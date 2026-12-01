@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YY-HSB-BACKUP-4T-1</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --bg: #f7f8fa;
+  --bg-card: #ffffff;
+  --bg-sub: #f0f2f5;
+  --fg: #111827;
+  --fg-muted: #6b7280;
+  --fg-dim: #9ca3af;
+  --accent: #0d9488;
+  --accent-bg: #f0fdfa;
+  --amber: #b45309;
+  --border: #e5e7eb;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1117;
+    --bg-card: #1a1d27;
+    --bg-sub: #13161f;
+    --fg: #f1f3f9;
+    --fg-muted: #9ca3af;
+    --fg-dim: #6b7280;
+    --accent: #2dd4bf;
+    --accent-bg: #0d2420;
+    --amber: #fbbf24;
+    --border: #262b38;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 2.5rem;
+}
+
+.drive-header {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  padding: 1.5rem 0 1.25rem;
+  margin-bottom: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.drive-header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.drive-title-group { flex: 1; min-width: 200px; }
+.drive-label {
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: .3rem;
+}
+.drive-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--fg);
+  letter-spacing: -.01em;
+}
+.drive-meta { font-size: 12px; color: var(--fg-muted); margin-top: .2rem; }
+
+.drive-stats {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.stat { text-align: right; }
+.stat-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+.stat-label { font-size: 11px; color: var(--fg-dim); letter-spacing: .04em; }
+
+.usage-bar {
+  width: 140px;
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.usage-fill {
+  height: 100%;
+  width: 49%;
+  background: var(--accent);
+  border-radius: 3px;
+}
+
+.sections { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem; }
+
+.section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.section-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  text-align: left;
+  color: var(--fg);
+}
+.section-toggle:hover { background: var(--bg-sub); }
+
+.toggle-icon {
+  font-size: 11px;
+  color: var(--fg-dim);
+  transition: transform .2s;
+  flex-shrink: 0;
+}
+.section.open .toggle-icon { transform: rotate(90deg); }
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: .95rem;
+  font-weight: 600;
+  flex: 1;
+  min-width: 0;
+}
+.section-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: .15rem;
+}
+.section-size {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: .85rem;
+  font-weight: 500;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.section-body { display: none; border-top: 1px solid var(--border); }
+.section.open .section-body { display: block; }
+
+.file-table { width: 100%; border-collapse: collapse; }
+.file-table tr { border-bottom: 1px solid var(--border); }
+.file-table tr:last-child { border-bottom: none; }
+.file-table td {
+  padding: .55rem 1.25rem;
+  font-size: 13px;
+  vertical-align: top;
+}
+.file-table td:first-child {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--fg);
+  word-break: break-all;
+  min-width: 0;
+}
+.file-table td:last-child {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--amber);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  padding-left: 1rem;
+}
+.file-table tr:nth-child(even) td { background: var(--bg-sub); }
+
+.subsection-label {
+  font-size: 11px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 600;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  padding: .6rem 1.25rem .3rem;
+  background: var(--bg-sub);
+  border-top: 1px solid var(--border);
+}
+.subsection-label:first-child { border-top: none; }
+
+.note {
+  font-size: 12px;
+  color: var(--fg-muted);
+  padding: .6rem 1.25rem;
+  background: var(--accent-bg);
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: .5rem;
+  align-items: flex-start;
+}
+.note-icon { flex-shrink: 0; color: var(--accent); }
+</style>
+</head>
+<body>
+
+<div class="drive-header">
+  <div class="drive-header-inner">
+    <div class="drive-title-group">
+      <div class="drive-label">External Drive Inventory</div>
+      <div class="drive-name">YY-HSB-BACKUP-4T-1</div>
+      <div class="drive-meta">Scanned 1 Dec 2026 · /Volumes/YY_BACKUP</div>
+    </div>
+    <div class="drive-stats">
+      <div class="stat">
+        <div class="stat-value">1.8 TB</div>
+        <div class="stat-label">Used</div>
+      </div>
+      <div>
+        <div class="usage-bar"><div class="usage-fill"></div></div>
+        <div class="stat-label" style="text-align:center;margin-top:.3rem">49% of 3.6 TB</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">1.9 TB</div>
+        <div class="stat-label">Free</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sections">
+
+  <div class="section open">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">Healthspan / Microbiome</span>
+        healthspan_dt
+      </div>
+      <span class="section-size">449 GB</span>
+    </button>
+    <div class="section-body">
+      <div class="subsection-label">AD Microbiome (public ENA cohort)</div>
+      <table class="file-table">
+        <tr><td>ad_mb/ — 175 ERR9578xxx samples (BAMs, VCFs, fastq)</td><td>371 GB</td></tr>
+      </table>
+      <div class="subsection-label">Probiotics Sequencing — fecal FOUNDER3 (Nov 2025)</div>
+      <table class="file-table">
+        <tr><td>sequencing_probiotics_fecalFOUNDER3_Nov2025_HAPHKEU250113-250001-HGC20250306005-0347/</td><td>26 GB</td></tr>
+      </table>
+      <div class="subsection-label">Shotgun Metagenomics (CCYY)</div>
+      <table class="file-table">
+        <tr><td>ShotgunMetagenomics_CCYY/ — 84MRW4 host-removed, gene families, pathway abundance</td><td>16 GB</td></tr>
+        <tr><td>ShotgunMetagenomics_CCYY.zip</td><td>16 GB</td></tr>
+      </table>
+      <div class="subsection-label">Metabolomics (Nov 2025)</div>
+      <table class="file-table">
+        <tr><td>metabolomics_C18_Amide_Nov2025_HAPHKEU250113-250003/ — C18 &amp; Amide, plasma &amp; medium, pos/neg</td><td>7.4 GB</td></tr>
+      </table>
+      <div class="subsection-label">Probiotics Sequencing — strains (Nov 2025)</div>
+      <table class="file-table">
+        <tr><td>sequencing_probiotics_strains_Nov2025_HAPHKEU250113-250002-HGC20250306005-0348/ — 8014, F9_8, G12_6, H1_7</td><td>7.2 GB</td></tr>
+      </table>
+      <div class="subsection-label">Other</div>
+      <table class="file-table">
+        <tr><td>Lost_and_Found/ — SAMs/BAMs from Desktop (F9, F12, D11, 8014control, Pop2)</td><td>3.0 GB</td></tr>
+        <tr><td>102264779306922821749/ — Rawdata_1.tar.gz</td><td>1.6 GB</td></tr>
+        <tr><td>KQFZKS_results.zip</td><td>2.0 MB</td></tr>
+      </table>
+      <div class="note">
+        <span class="note-icon">ℹ</span>
+        <span>MetaPhlAn species files (concatenated_metaphlan_bugs_list.tsv) preserved in each sample's humann_output/ after humann_temp cleanup.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section open">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">HPC — Cambridge CSD3</span>
+        hpc/cc
+      </div>
+      <span class="section-size">487 GB</span>
+    </button>
+    <div class="section-body">
+      <div class="subsection-label">Stool Metagenomics — Histone 10 cohort</div>
+      <table class="file-table">
+        <tr><td>3_stool_histon10/ — HIS1–9, CM1, JM1, LG1, MF1, SG1 · results: align (sorted BAMs), humann output, variants, fastqc</td><td>364 GB</td></tr>
+      </table>
+      <div class="subsection-label">Stool Metagenomics — Founders 3 cohort</div>
+      <table class="file-table">
+        <tr><td>1_stool_founders3/ — YY1, CC1, SG1 (BASE + 1WK) · results: align, humann output, variants</td><td>116 GB</td></tr>
+      </table>
+      <div class="subsection-label">Probiotics Sequencing (raw fastq)</div>
+      <table class="file-table">
+        <tr><td>2_probiotics_seq/ — raw fastq.gz for probiotic strains</td><td>7.2 GB</td></tr>
+      </table>
+      <div class="subsection-label">QC &amp; Metadata</div>
+      <table class="file-table">
+        <tr><td>HGC20250306005-0347_EN_qcreport.tar.gz</td><td>1.8 MB</td></tr>
+        <tr><td>HGC20250306005-0348_EN_qcreport.tar.gz</td><td>1.4 MB</td></tr>
+        <tr><td>qc_sample.csv · md5.txt</td><td>—</td></tr>
+      </table>
+      <div class="note">
+        <span class="note-icon">ℹ</span>
+        <span>HPC source: yzy21@login-cpu.hpc.cam.ac.uk:~/rds_yy/cc/ (618 GB on HPC; rsync in progress Dec 2026 — final ~131 GB still transferring).</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">Mass Spec / Proteomics · Bacterial Genome</span>
+        YizhouYu
+      </div>
+      <span class="section-size">637 GB</span>
+    </button>
+    <div class="section-body">
+      <div class="subsection-label">Mass Spectrometry — Proteomics</div>
+      <table class="file-table">
+        <tr><td>4146049508_AbetaTPP_Apr23/ — Aβ TPP experiment (raw + mzML)</td><td>285 GB</td></tr>
+        <tr><td>4013373121_MetTPP_May23/ — Met TPP experiment (raw + mzML)</td><td>181 GB</td></tr>
+        <tr><td>4075967806_FlyTMT_Aug23/ — Fly TMT Aug 2023</td><td>67 GB</td></tr>
+        <tr><td>3319961623_RNAiAmyloidB_Nov22/ — RNAi Amyloid-β Nov 2022</td><td>36 GB</td></tr>
+        <tr><td>4238444612_YY_MtMemb_Apr23/</td><td>2.1 GB</td></tr>
+        <tr><td>aripiprazole_tpp.zip · Aripiprazole.zip · Prestwick.zip</td><td>1.2 GB</td></tr>
+      </table>
+      <div class="subsection-label">Bacterial Genome Sequencing (sorted BAMs + raw fastq)</div>
+      <table class="file-table">
+        <tr><td>Pop2_1 · Pop2_2 · Pop8_1 · Pop8_2 · G7_1 · G7_2 · C2_1 · C2_2 · B4_1 · E6_1 · L_par_1 · L_par_2 — fastq.gz + sorted BAMs</td><td>~37 GB</td></tr>
+        <tr><td>H1-trial-B4-054.bam</td><td>2.2 GB</td></tr>
+        <tr><td>GRCh38.primary_assembly.genome.fa-002.bwt · GCF_000001405.40-004.gz — reference indices</td><td>~5 GB</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">Mass Spec — Fly RNAi TMT</span>
+        2629530893_YY_FlyRNAi_TMT
+      </div>
+      <span class="section-size">112 GB + 76 GB archive</span>
+    </button>
+    <div class="section-body">
+      <table class="file-table">
+        <tr><td>2629530893_YY_FlyRNAi_TMT/ — 24 × TMT1/TMT2 fractions (raw + mzML), CxlRNAi experiment</td><td>112 GB</td></tr>
+        <tr><td>2629530893_YY_FlyRNAi_TMT.tar.gz — compressed archive of same</td><td>76 GB</td></tr>
+      </table>
+      <div class="note">
+        <span class="note-icon">⚠</span>
+        <span>Folder and tar.gz are both present — ~76–112 GB of redundancy. Consider deleting the folder once tar.gz is verified.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">Proteomics — Methylation LFQ</span>
+        2143602859_Yizhou_Methylome
+      </div>
+      <span class="section-size">38 GB</span>
+    </button>
+    <div class="section-body">
+      <table class="file-table">
+        <tr><td>tests/</td><td>20 GB</td></tr>
+        <tr><td>LFQallFiles/</td><td>6.5 GB</td></tr>
+        <tr><td>totalProteome/</td><td>4.4 GB</td></tr>
+        <tr><td>monoMethylLFQ/</td><td>2.1 GB</td></tr>
+        <tr><td>panKMeLFQ/</td><td>1.7 GB</td></tr>
+        <tr><td>DiMethylSymetricLFQ/</td><td>1.6 GB</td></tr>
+        <tr><td>AssymetricMeLFQ/</td><td>1.4 GB</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <button class="section-toggle" onclick="toggle(this)">
+      <span class="toggle-icon">▶</span>
+      <div class="section-title">
+        <span class="section-eyebrow">Collaboration Data</span>
+        SL Abeta datasets
+      </div>
+      <span class="section-size">3.2 GB</span>
+    </button>
+    <div class="section-body">
+      <table class="file-table">
+        <tr><td>SL Abeta July 2023/</td><td>2.0 GB</td></tr>
+        <tr><td>SL Abeta 210423/</td><td>1.2 GB</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggle(btn) {
+  const section = btn.closest('.section');
+  section.classList.toggle('open');
+}
+</script>
+</body>
+</html>
