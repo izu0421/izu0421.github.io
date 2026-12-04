@@ -1,0 +1,8 @@
+dataset	assay_type	disease	condition	n_samples
+GSE125527	whole_transcriptome	UC	HC	8
+GSE125527	whole_transcriptome	UC	UC	7
+GSE245403	targeted_panel	RA	B	12
+GSE245403	targeted_panel	RA	F	8
+GSE245403	targeted_panel	RA	S	4
+GSE261334	whole_transcriptome	UC	HC	5
+GSE261334	whole_transcriptome	UC	UC	10

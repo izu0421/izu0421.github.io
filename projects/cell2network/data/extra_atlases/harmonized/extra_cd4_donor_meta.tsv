@@ -1,0 +1,55 @@
+dataset	sample_id	donor	disease	condition	tissue	n_cd4_cells	note
+GSE245403	GSE245403|BRA737_B	BRA737	RA	B	blood	1387	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA737_F	BRA737	RA	F	blood	1031	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA436_B	BRA436	RA	B	blood	1165	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA436_F	BRA436	RA	F	blood	1571	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA472_B	BRA472	RA	B	blood	827	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA472_F	BRA472	RA	F	blood	753	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA309_B	BRA309	RA	B	blood	1493	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA309_F	BRA309	RA	F	blood	1484	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA533_B	BRA533	RA	B	blood	1736	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA533_F	BRA533	RA	F	blood	1291	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA571_B	BRA571	RA	B	blood	2014	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA571_F	BRA571	RA	F	blood	1755	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA575_B	BRA575	RA	B	blood	2026	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA575_F	BRA575	RA	F	blood	2182	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA127_B	BRA127	RA	B	blood	1265	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA127_S	BRA127	RA	S	blood	1384	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA838_B	BRA838	RA	B	blood	1612	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA838_F	BRA838	RA	F	blood	1395	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA409_B	BRA409	RA	B	blood	4642	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA409_S	BRA409	RA	S	blood	1984	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA765_B	BRA765	RA	B	blood	1901	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA765_S	BRA765	RA	S	blood	2148	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA976_B	BRA976	RA	B	blood	2300	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE245403	GSE245403|BRA976_S	BRA976	RA	S	blood	1439	CD4 FACS-sorted; BD Rhapsody TARGETED panel, 378 genes measured after HGNC harmonization; condition=timepoint code (B=baseline; second visit F or S) - verify B/F/S semantics in GSE245403 series metadata before contrast design
+GSE261334	GSE261334|HC-1	HC-1	UC	HC	PBMC	634	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|HC-5	HC-5	UC	HC	PBMC	280	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|HC-2	HC-2	UC	HC	PBMC	196	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|HC-3	HC-3	UC	HC	PBMC	198	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|HC-4	HC-4	UC	HC	PBMC	566	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-1	IBD-1	UC	UC	PBMC	1471	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-9	IBD-9	UC	UC	PBMC	1430	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-10	IBD-10	UC	UC	PBMC	911	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-2	IBD-2	UC	UC	PBMC	1636	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-3	IBD-3	UC	UC	PBMC	792	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-4	IBD-4	UC	UC	PBMC	1257	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-5	IBD-5	UC	UC	PBMC	393	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-6	IBD-6	UC	UC	PBMC	944	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-7	IBD-7	UC	UC	PBMC	1475	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE261334	GSE261334|IBD-8	IBD-8	UC	UC	PBMC	363	whole-PBMC 10x; CD4 marker-gated; replicates summed per donor
+GSE125527	GSE125527|C2	C2	UC	HC	PBMC	55	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C3	C3	UC	HC	PBMC	386	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C4	C4	UC	HC	PBMC	222	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C5	C5	UC	HC	PBMC	74	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C6	C6	UC	HC	PBMC	204	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C7	C7	UC	HC	PBMC	40	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C8	C8	UC	HC	PBMC	99	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|C9	C9	UC	HC	PBMC	223	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U1	U1	UC	UC	PBMC	200	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U2	U2	UC	UC	PBMC	110	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U3	U3	UC	UC	PBMC	237	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U4	U4	UC	UC	PBMC	113	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U5	U5	UC	UC	PBMC	175	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U6	U6	UC	UC	PBMC	158	PBMC T cells, CD4 marker-gated (rectum compartment excluded)
+GSE125527	GSE125527|U7	U7	UC	UC	PBMC	163	PBMC T cells, CD4 marker-gated (rectum compartment excluded)

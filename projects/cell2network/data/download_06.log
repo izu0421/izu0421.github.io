@@ -1,0 +1,66 @@
+[06] GSE261334  <-  GSE261334_RAW.tar
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0  477M    0  483k    0     0   610k      0  0:13:20 --:--:--  0:13:20  610k  7  477M    7 35.0M    0     0  20.3M      0  0:00:23  0:00:01  0:00:22 20.3M 14  477M   14 71.1M    0     0  25.8M      0  0:00:18  0:00:02  0:00:16 25.8M 20  477M   20 99.4M    0     0  26.5M      0  0:00:17  0:00:03  0:00:14 26.5M 28  477M   28  135M    0     0  28.6M      0  0:00:16  0:00:04  0:00:12 28.6M 35  477M   35  167M    0     0  29.2M      0  0:00:16  0:00:05  0:00:11 33.8M 41  477M   41  199M    0     0  29.7M      0  0:00:16  0:00:06  0:00:10 32.9M 48  477M   48  232M    0     0  30.0M      0  0:00:15  0:00:07  0:00:08 32.4M 55  477M   55  265M    0     0  30.3M      0  0:00:15  0:00:08  0:00:07 33.2M 62  477M   62  297M    0     0  30.6M      0  0:00:15  0:00:09  0:00:06 32.4M 69  477M   69  330M    0     0  30.7M      0  0:00:15  0:00:10  0:00:05 32.5M 75  477M   75  362M    0     0  30.9M      0  0:00:15  0:00:11  0:00:04 32.5M 82  477M   82  395M    0     0  31.0M      0  0:00:15  0:00:12  0:00:03 32.5M 89  477M   89  427M    0     0  31.1M      0  0:00:15  0:00:13  0:00:02 32.5M 96  477M   96  460M    0     0  31.2M      0  0:00:15  0:00:14  0:00:01 32.5M100  477M  100  477M    0     0  31.2M      0  0:00:15  0:00:15 --:--:-- 32.4M
+[06] untar GSE261334_RAW.tar
+  extracted -> /data/yzy21/yy/cs/cell2network/data/extra_atlases/GSE261334
+[06] GSE150672  <-  GSE150672_Skin_Expression_counts.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 16 75.1M   16 12.1M    0     0  10.5M      0  0:00:07  0:00:01  0:00:06 10.5M 86 75.1M   86 65.1M    0     0  30.3M      0  0:00:02  0:00:02 --:--:-- 30.2M100 75.1M  100 75.1M    0     0  31.9M      0  0:00:02  0:00:02 --:--:-- 31.9M
+[06] GSE150672  <-  GSE150672_rsem.genes.count.matrix.txt.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  9 4400k    9  398k    0     0   590k      0  0:00:07 --:--:--  0:00:07  589k100 4400k  100 4400k    0     0  4356k      0  0:00:01  0:00:01 --:--:-- 4360k
+[06] GSE125527  <-  GSE125527_UMI_cell_table_sparse.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0  187M    0  202k    0     0   347k      0  0:09:12 --:--:--  0:09:12  347k 19  187M   19 36.3M    0     0  23.4M      0  0:00:08  0:00:01  0:00:07 23.4M 47  187M   47 89.5M    0     0  35.1M      0  0:00:05  0:00:02  0:00:03 35.0M 76  187M   76  143M    0     0  40.2M      0  0:00:04  0:00:03  0:00:01 40.2M100  187M  100  187M    0     0  42.7M      0  0:00:04  0:00:04 --:--:-- 42.8M
+[06] GSE125527  <-  GSE125527_cell_metadata.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  545k  100  545k    0     0   807k      0 --:--:-- --:--:-- --:--:--  807k
+[06] GSE125527  <-  GSE125527_gene_id_rownames.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 34958  100 34958    0     0  95005      0 --:--:-- --:--:-- --:--:-- 94994
+[06] GSE125527  <-  GSE125527_cell_id_colnames.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  357k  100  357k    0     0   576k      0 --:--:-- --:--:-- --:--:--  576k
+[06] GSE125527  <-  GSE125527_Tcell_cluster.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  224k  100  224k    0     0   379k      0 --:--:-- --:--:-- --:--:--  379k
+[06] GSE125527  <-  GSE125527_Bcell_cluster.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 36 87626   36 31603    0     0  87422      0  0:00:01 --:--:--  0:00:01 87301100 87626  100 87626    0     0   192k      0 --:--:-- --:--:-- --:--:--  192k
+[06] GSE255108  <-  GSE255108_edgeR_DEGs_2024-08-08.xlsx
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 11 13.1M   11 1554k    0     0  1690k      0  0:00:07 --:--:--  0:00:07 1689k100 13.1M  100 13.1M    0     0  10.4M      0  0:00:01  0:00:01 --:--:-- 10.4M
+[06] GSE245403  <-  GSE245403_RAW.tar
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  1 10.7M    1  140k    0     0   239k      0  0:00:45 --:--:--  0:00:45  239k 56 10.7M   56 6210k    0     0  3982k      0  0:00:02  0:00:01  0:00:01 3981k100 10.7M  100 10.7M    0     0  5684k      0  0:00:01  0:00:01 --:--:-- 5684k
+[06] untar GSE245403_RAW.tar
+  extracted -> /data/yzy21/yy/cs/cell2network/data/extra_atlases/GSE245403
+[06] GSE243270  <-  GSE243270_P454-1_AAAKWLNHV_220426_combined_counts.csv.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  5 2521k    5  148k    0     0   276k      0  0:00:09 --:--:--  0:00:09  276k100 2521k  100 2521k    0     0  2907k      0 --:--:-- --:--:-- --:--:-- 2907k
+[06] done. Manifest: /data/yzy21/yy/cs/cell2network/data/extra_atlases/DOWNLOAD_MANIFEST.tsv
+accession	file	bytes	md5
+GSE261334	GSE261334_RAW.tar	500776960	4b8ca10fb8d700e6864ef5396b613fbf
+GSE150672	GSE150672_Skin_Expression_counts.csv.gz	78789631	7cba256f6f79f2ec409f37ecf8f0d3e5
+GSE150672	GSE150672_rsem.genes.count.matrix.txt.gz	4505607	e12025de8318559aa073d1c0562bd553
+GSE125527	GSE125527_UMI_cell_table_sparse.csv.gz	196764753	b9ae9ed9c9e9a8dc428fe5872f32d4aa
+GSE125527	GSE125527_cell_metadata.csv.gz	558948	1a3b765a4155a6a8ea0d456e6963da25
+GSE125527	GSE125527_gene_id_rownames.csv.gz	34958	0b1d3e83f424019467093318419ec448
+GSE125527	GSE125527_cell_id_colnames.csv.gz	365935	3dcfc0df5826ec6a63d3addac0f88d8e
+GSE125527	GSE125527_Tcell_cluster.csv.gz	229814	9452f2cc0818caca40a2928a9ec1bd63
+GSE125527	GSE125527_Bcell_cluster.csv.gz	87626	f5fa849f2dea7e44b3c67b8dbf16a6be
+GSE255108	GSE255108_edgeR_DEGs_2024-08-08.xlsx	13793194	46bed52eba8d02912d63b48b8fa56748
+GSE245403	GSE245403_RAW.tar	11223040	9d6929d399828d6fb71b51a50424c426
+GSE243270	GSE243270_P454-1_AAAKWLNHV_220426_combined_counts.csv.gz	2581682	09611d50886603187c9c47c1c607ae0f

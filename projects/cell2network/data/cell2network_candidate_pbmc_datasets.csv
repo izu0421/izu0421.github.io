@@ -1,0 +1,10 @@
+disease,accession,platform,cohort,processed_data,fit_note
+UC (IBD),GSE125527,droplet scRNA + TCR/BCR,"15 patients, colon + blood immune cells",sparse UMI table + cell metadata + cluster labels (.csv.gz),UC focus disease; has blood compartment
+UC (IBD),GSE261334,droplet scRNA,"10 UC (5 responder/5 non) + 5 controls, circulating",GEO supp (RAW.tar + processed),"circulating immune cells, treatment-response design"
+RA,GSE245403,droplet scRNA (sorted CD4/CD8/B),"flare vs drug-free remission, peripheral blood",GEO supp,RA focus disease; sorted T/B from blood
+RA,GSE255108,droplet scRNA,"64 samples, inflammatory arthritis",GEO supp,RA; larger sample count
+MS,GSE144744,droplet scRNA,9 RRMS patients PBMC (primary cohort) + validation,GEO supp,"PBMC, replication cohort built in"
+SLE,GSE-see-below,—,SLE best served by dedicated lupus atlases (see note),—,many SLE series; pick by CD4 content
+T1D,GSE243270,droplet scRNA,"recent-onset T1D children, Treg therapy",GEO supp,"blood, longitudinal"
+Psoriasis/inflam skin,GSE150672,droplet scRNA,5 inflammatory skin diseases,GEO supp,psoriasis + related; skin (not PBMC) — caveat
+Systemic sclerosis,GSE195452,droplet scRNA,SSc cohort,GEO supp,SSc; skin-focused — caveat
