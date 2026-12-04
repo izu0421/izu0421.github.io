@@ -35,7 +35,7 @@ img.fig { width:100%; border:1px solid var(--border); border-radius:8px; backgro
 
 <p class=muted><a href="../">← projects</a></p>
 <h1>Vitamin D pathway × Alzheimer's disease, PFC427</h1>
-<p><span class=tag>exploratory · Jul–Aug 2026</span> <span class=muted>ROSMAP prefrontal cortex snRNA-seq (Mathys et al.):
+<p><span class=tag>retired · archived 2026-12-04</span> <span class=muted>Jul–Aug 2026 ·</span> <span class=muted>ROSMAP prefrontal cortex snRNA-seq (Mathys et al.):
 2.33M nuclei, 427 donors (238 AD, 189 control)</span></p>
 <p>Question: is vitamin D signalling in the aged human cortex different in Alzheimer's disease, by cell type and by sex?</p>
 
@@ -108,9 +108,14 @@ independent and should not be read as evidence.</td></tr>
 <li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_vdr_lmm_major.csv">results/pfc427_vdr_lmm_major.csv</a> <span class=sz>3.0 KB</span></li>
 <li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_vitD_score_sex_celltype.csv">results/pfc427_vitD_score_sex_celltype.csv</a> <span class=sz>2.8 KB</span></li></ul></details>
 
-<h2>Not published here</h2>
-<p class=muted>ROSMAP data are controlled access (AD Knowledge Portal data use agreement), so the per-donor metadata
-(<code>data/</code>), the per-cell score tables and the model input files that carry donor IDs are kept only on the
-lab server (<code>cs/vitaminD_AD_PFC427</code>, raw h5ad in <code>/data/yzy21/vitaminD_AD_PFC427</code>).</p>
+<h2>Why it stopped</h2>
+<p>The one robust signal (canonical VDR response up in AD oligodendrocytes) did not carry to the donor level: a vitamin D
+score does not separate AD from control donors (OR 1.06, p = 0.66), two of three scores were null everywhere, and the
+sex-specific patterns did not survive donor-level FDR.</p>
 
+<h2>Not published here</h2>
+<p class=muted>ROSMAP data are controlled access (AD Knowledge Portal data use agreement). The per-donor metadata, the
+per-cell score tables and the model inputs with donor IDs were never published and were deleted at retirement. To rerun:
+request PFC427 (Mathys et al., ROSMAP) from the AD Knowledge Portal, then <code>extract_pfc427.py</code> →
+<code>extract_vdr_response.py</code> → <code>*_prep.py</code> → <code>*_fit.R</code>.</p>
 </main></body></html>
