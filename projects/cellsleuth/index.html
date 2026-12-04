@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellSleuth — archive</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --sub:#f0f2f5; --fg:#111827; --muted:#6b7280; --accent:#0d9488; --amber:#b45309; --border:#e5e7eb; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1117; --card:#1a1d27; --sub:#13161f; --fg:#f1f3f9; --muted:#9ca3af; --accent:#2dd4bf; --amber:#fbbf24; --border:#262b38; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:14px/1.6 Inter,system-ui,sans-serif; margin:0; padding:0 16px 3rem; }
+main { max-width:960px; margin:0 auto; }
+h1,h2,h3 { font-family:'Space Grotesk',sans-serif; }
+h1 { margin:2rem 0 .2rem; font-size:2rem; } h2 { margin-top:2.2rem; font-size:1.2rem; } h3 { margin:.2rem 0; font-size:1.05rem; }
+.tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:var(--sub); color:var(--amber); border:1px solid var(--border); }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; }
+pre { font:12.5px/1.45 'JetBrains Mono',monospace; overflow-x:auto; margin:0; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th,td { text-align:left; padding:4px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-weight:500; }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+.muted { color:var(--muted); }
+code { font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+
+details { background:var(--card); border:1px solid var(--border); border-radius:8px; margin:.5rem 0; padding:.4rem .9rem; }
+summary { cursor:pointer; font-weight:500; }
+ul.files { list-style:none; padding-left:.5rem; font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+.sz { color:var(--muted); font-size:12px; }
+img.fig { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
+</style>
+</head>
+<body><main>
+
+<p class=muted><a href="../">← projects</a></p>
+<h1>CellSleuth</h1>
+<p><span class=tag>paused · code archived 2026-12-04</span> <span class=muted>Jun–Aug 2026</span></p>
+<p>A clinical-genomics agent grounded in a single-cell atlas of <b>6.5M PBMCs from 1,047 patients across 19 inflammatory
+diseases</b> (Muñoz-Viana et al., <i>Nature Medicine</i> 2025), with a brain snRNA atlas alongside. Every statement the
+agent makes is meant to be anchored to a database row.</p>
+
+<h2>How it works</h2>
+<div class=card><pre>
+ query ─▶ Stage 1  planner LLM runs the tool chain (~25 typed MCP tools over DuckDB + live APIs)
+                    GWAS · eQTL (OneK1K, SingleBrain) · ChEMBL · Open Targets L2G/V2G · AlphaGenome
+                    + live DE on the PBMC and brain atlases
+       ─▶ Stage 2  clinical interpretation + hypotheses (MedGemma-27B local, or Claude)
+       ─▶ Stage 3  per-target novelty/toxicity, then an experimental programme
+       ─▶ Stage 4  translational roadmap (JSON)
+       ─▶ Stage 5  verification: citation checks, data grounding, cross-stage consistency, auto-correction
+       ─▶ HTML report          (screening mode: a panel of queries + cross-query summary)
+</pre></div>
+
+<h2>What was learned</h2>
+<div class=card><table>
+<tr><th>question</th><th>result</th></tr>
+<tr><td>One shared blood + brain scGPT latent?</td><td>No, twice: zero-shot scGPT mixed nothing (pure batch), and
+domain-adversarial fine-tuning collapsed. Blood immune and brain cells are kept as separate compartments.</td></tr>
+<tr><td>Does the cell-language adapter (frozen scGPT → 4 soft tokens → Nemotron-Nano-8B QLoRA) read the cell?</td>
+<td>Yes for cell type: accuracy 95.8% falls to 16.7% when embeddings are shuffled. Disease is weaker: blood 58%, brain 0%
+(brain disease programmes are themselves weak).</td></tr>
+<tr><td>Which in-silico perturbation backend to trust?</td><td>CellOracle GRN propagation: 0.80 directional accuracy against
+known drug effects (JAK→ISG 6/6). The scANVI condition-shift backend scored 0.20 and was dropped.</td></tr>
+</table></div>
+
+<h2>Where things are</h2>
+<div class=card><table>
+<tr><th>what</th><th>where</th></tr>
+<tr><td>Code, notebooks, all logs and screen shards, small models (2,496 files, ~3.1 GB)</td>
+<td><a href="https://github.com/izu0421/cellsleuth">github.com/izu0421/cellsleuth</a> (private repo)</td></tr>
+<tr><td>PBMC inflammation atlas</td><td>Zenodo <a href="https://zenodo.org/records/14851902">14851902</a> (md5 14fa25b5ff8d5703e13838b2f17274c5)</td></tr>
+<tr><td>Brain DLPFC snRNA atlas</td><td><a href="https://cellxgene.cziscience.com/collections/84ce6837-548d-4a1f-919f-0bc0d9a3952f">CZ CELLxGENE collection</a>,
+dataset version 0e853475-e298-4b09-881a-ed0b60d5a8c9</td></tr>
+<tr><td>DuckDB (114 GB), trained adapter/scGPT checkpoints (~0.2 GB each), joint subsample h5ads</td><td>local only; listed in the repo README</td></tr>
+</table></div>
+
+</main></body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitamin D × AD (PFC427) — archive</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --sub:#f0f2f5; --fg:#111827; --muted:#6b7280; --accent:#0d9488; --amber:#b45309; --border:#e5e7eb; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1117; --card:#1a1d27; --sub:#13161f; --fg:#f1f3f9; --muted:#9ca3af; --accent:#2dd4bf; --amber:#fbbf24; --border:#262b38; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:14px/1.6 Inter,system-ui,sans-serif; margin:0; padding:0 16px 3rem; }
+main { max-width:960px; margin:0 auto; }
+h1,h2,h3 { font-family:'Space Grotesk',sans-serif; }
+h1 { margin:2rem 0 .2rem; font-size:2rem; } h2 { margin-top:2.2rem; font-size:1.2rem; } h3 { margin:.2rem 0; font-size:1.05rem; }
+.tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:var(--sub); color:var(--amber); border:1px solid var(--border); }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; }
+pre { font:12.5px/1.45 'JetBrains Mono',monospace; overflow-x:auto; margin:0; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th,td { text-align:left; padding:4px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-weight:500; }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+.muted { color:var(--muted); }
+code { font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+
+details { background:var(--card); border:1px solid var(--border); border-radius:8px; margin:.5rem 0; padding:.4rem .9rem; }
+summary { cursor:pointer; font-weight:500; }
+ul.files { list-style:none; padding-left:.5rem; font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+.sz { color:var(--muted); font-size:12px; }
+img.fig { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
+</style>
+</head>
+<body><main>
+
+<p class=muted><a href="../">← projects</a></p>
+<h1>Vitamin D pathway × Alzheimer's disease, PFC427</h1>
+<p><span class=tag>exploratory · Jul–Aug 2026</span> <span class=muted>ROSMAP prefrontal cortex snRNA-seq (Mathys et al.):
+2.33M nuclei, 427 donors (238 AD, 189 control)</span></p>
+<p>Question: is vitamin D signalling in the aged human cortex different in Alzheimer's disease, by cell type and by sex?</p>
+
+<h2>Approach</h2>
+<div class=card><pre>
+ PFC427 nuclei ─▶ three per-cell scores
+                    vitamin D metabolism panel (VDR, RXRs, CYP2R1/27B1/24A1, GC, …; 15 genes)
+                    VDR targets from ChEA · canonical VDR response genes   (vdr_response_genesets.json)
+               ─▶ per cell type: lmer(score ~ AD + sex + age + (1|donor)), BH within score   (7 major, 59 fine types)
+               ─▶ donor level: logit(AD ~ vitamin D score + sex + age), and sex-stratified Cohen's d
+</pre></div>
+
+<h2>What it found</h2>
+<div class=card><table>
+<tr><th>test</th><th>result</th></tr>
+<tr><td>Canonical VDR-response score, major cell types</td><td><b>Higher in AD oligodendrocytes</b>: β = +0.019 (SE 0.0056),
+FDR 0.006, 637,391 nuclei from 427 donors. No other major type passes FDR.</td></tr>
+<tr><td>Same score, 59 fine cell types</td><td>2 pass FDR: capillary endothelium (β +0.038, FDR 0.008) and Oli OPALIN
+(β +0.019, FDR 0.020); Oli RASGRF1 is next (FDR 0.063).</td></tr>
+<tr><td>Metabolism panel and ChEA VDR-target scores</td><td>0 of 59 fine types and 0 of 7 major types pass FDR.</td></tr>
+<tr><td>Does the vitamin D score predict AD at the donor level?</td><td>No: OR 1.06 (0.83–1.35), p = 0.66. Age does (OR 1.56 per SD, p = 2×10⁻⁵).
+Per cell type, the vitamin D OR runs 0.92–1.16 with every FDR ≥ 0.54.</td></tr>
+<tr><td>Sex differences</td><td>Opposite nominal directions (female: lower in AD neurons; male: higher in AD glia), none surviving
+donor-level FDR. The very small cell-level p-values in <code>pfc427_vitD_score_sex_celltype.csv</code> treat nuclei as
+independent and should not be read as evidence.</td></tr>
+</table></div>
+<img class=fig src="results/fig_pfc427_vitD_sex_diff.png" alt="Sex-stratified vitamin D pathway score by cell type">
+
+<h2>Files</h2>
+<p class=muted>Code, logs, the aggregate result tables and the figure. Links open GitHub's viewer.</p>
+<details open><summary>(top level) <span class=sz>21 files · 40.1 KB</span></summary><ul class=files><li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/ad_logit.py">ad_logit.py</a> <span class=sz>2.1 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/ad_logit2.py">ad_logit2.py</a> <span class=sz>2.8 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/ad_logit3.py">ad_logit3.py</a> <span class=sz>2.7 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/ad_logit_percelltype.py">ad_logit_percelltype.py</a> <span class=sz>2.9 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/diag.py">diag.py</a> <span class=sz>986 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/extract_pfc427.py">extract_pfc427.py</a> <span class=sz>2.1 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/extract_vdr_response.py">extract_vdr_response.py</a> <span class=sz>1.5 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/inspect_h5ad.py">inspect_h5ad.py</a> <span class=sz>715 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/inspect_rds.R">inspect_rds.R</a> <span class=sz>500 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_finer_fit.R">lmm_finer_fit.R</a> <span class=sz>1.1 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_finer_prep.py">lmm_finer_prep.py</a> <span class=sz>1.7 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_fit.R">lmm_fit.R</a> <span class=sz>1.5 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_fit2.R">lmm_fit2.R</a> <span class=sz>1.4 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_prep.py">lmm_prep.py</a> <span class=sz>1.2 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/lmm_tocsv.py">lmm_tocsv.py</a> <span class=sz>255 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/probe_join.py">probe_join.py</a> <span class=sz>822 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/sex_fig.py">sex_fig.py</a> <span class=sz>3.2 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/sex_stats.py">sex_stats.py</a> <span class=sz>2.4 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/vdr_lmm_fit.R">vdr_lmm_fit.R</a> <span class=sz>1.7 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/vdr_lmm_prep.py">vdr_lmm_prep.py</a> <span class=sz>2.1 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/vdr_response_genesets.json">vdr_response_genesets.json</a> <span class=sz>6.3 KB</span></li></ul></details>
+<details><summary>logs <span class=sz>11 files · 13.1 KB</span></summary><ul class=files><li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/ad_logit.log">logs/ad_logit.log</a> <span class=sz>527 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/ad_logit3.log">logs/ad_logit3.log</a> <span class=sz>1.1 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/download.log">logs/download.log</a> <span class=sz>7 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/extract.log">logs/extract.log</a> <span class=sz>245 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/finer_lmm.log">logs/finer_lmm.log</a> <span class=sz>5.2 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/finer_prep.log">logs/finer_prep.log</a> <span class=sz>1017 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/lmm.log">logs/lmm.log</a> <span class=sz>206 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/lmm2.log">logs/lmm2.log</a> <span class=sz>1.6 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/vdr_extract.log">logs/vdr_extract.log</a> <span class=sz>343 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/vdr_lmm.log">logs/vdr_lmm.log</a> <span class=sz>2.5 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/logs/vdr_lmm_prep.log">logs/vdr_lmm_prep.log</a> <span class=sz>361 B</span></li></ul></details>
+<details open><summary>results <span class=sz>9 files · 241.9 KB</span></summary><ul class=files><li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/fig_pfc427_vitD_sex_diff.png">results/fig_pfc427_vitD_sex_diff.png</a> <span class=sz>195.8 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_AD_logit_percelltype_vitD.csv">results/pfc427_AD_logit_percelltype_vitD.csv</a> <span class=sz>1.4 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_AD_logit_sex_age_celltype_vitD.csv">results/pfc427_AD_logit_sex_age_celltype_vitD.csv</a> <span class=sz>1.5 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_finer_celltype_summary.csv">results/pfc427_finer_celltype_summary.csv</a> <span class=sz>2.2 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_lmm_finer_percelltype_vitD.csv">results/pfc427_lmm_finer_percelltype_vitD.csv</a> <span class=sz>8.4 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_lmm_percelltype_vitD.csv">results/pfc427_lmm_percelltype_vitD.csv</a> <span class=sz>984 B</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_vdr_lmm_finer.csv">results/pfc427_vdr_lmm_finer.csv</a> <span class=sz>25.9 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_vdr_lmm_major.csv">results/pfc427_vdr_lmm_major.csv</a> <span class=sz>3.0 KB</span></li>
+<li><a href="https://github.com/izu0421/izu0421.github.io/blob/master/projects/vitaminD_AD_PFC427/results/pfc427_vitD_score_sex_celltype.csv">results/pfc427_vitD_score_sex_celltype.csv</a> <span class=sz>2.8 KB</span></li></ul></details>
+
+<h2>Not published here</h2>
+<p class=muted>ROSMAP data are controlled access (AD Knowledge Portal data use agreement), so the per-donor metadata
+(<code>data/</code>), the per-cell score tables and the model input files that carry donor IDs are kept only on the
+lab server (<code>cs/vitaminD_AD_PFC427</code>, raw h5ad in <code>/data/yzy21/vitaminD_AD_PFC427</code>).</p>
+
+</main></body></html>

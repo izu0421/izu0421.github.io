@@ -1,0 +1,8 @@
+[21] loading integrated h5ad
+[21] 188,422 cells x 17,165 genes; obsm=['X_scVI', 'X_umap']
+[21] loading perturb DE
+[21] shared genes: 9936
+[21] matching 33983 KDs to 60000 cells
+[21] placed 7874 KD signatures
+[21] wrote /data/yzy21/yy/cs/cell2network/data/integrated/perturb_projected_integrated.parquet (33983 rows, 33983 with reversal)
+[21] DONE

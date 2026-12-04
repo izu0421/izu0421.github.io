@@ -1,0 +1,8 @@
+submatrix (2580107, 15) t=184s
+saved expr+score (2580107, 17) t=186s
+annotated (2327742, 9) matched_meta=2327742
+grp counts {'AD': 1272679, 'Control': 1055063}
+sex counts {'female': 1173975, 'male': 1153767}
+n_individuals 427
+DONE t=195s
+EXIT_0

@@ -1,0 +1,47 @@
+[16] loading cd4_BC_scvi.h5ad
+[16] 1,884,217 cells x 2,000 genes; X_scVI=True
+[16] building exact kNN (k=100) on X_scVI (1884217, 30) with 16 threads
+[16] kNN done; assembling CSR
+[16] scoring 20 diseases: ['RA', 'PSA', 'CD', 'UC', 'PS', 'SLE', 'asthma', 'COPD', 'BRCA', 'cirrhosis', 'CRC', 'sepsis', 'HNSCC', 'HBV', 'MS', 'NPC', 'HIV', 'COVID', 'flu', 'MG']
+[16]   RA: 91632 cells, mean_enr(disease)=7.501 mean_enr(healthy)=-23.844
+[16]   PSA: 54762 cells, mean_enr(disease)=9.832 mean_enr(healthy)=-30.216
+[16]   CD: 51502 cells, mean_enr(disease)=5.770 mean_enr(healthy)=-23.451
+[16]   UC: 41678 cells, mean_enr(disease)=8.041 mean_enr(healthy)=-26.621
+[16]   PS: 66478 cells, mean_enr(disease)=9.685 mean_enr(healthy)=-26.632
+[16]   SLE: 211157 cells, mean_enr(disease)=2.810 mean_enr(healthy)=-6.188
+[16]   asthma: 23614 cells, mean_enr(disease)=4.654 mean_enr(healthy)=-24.250
+[16]   COPD: 26254 cells, mean_enr(disease)=4.509 mean_enr(healthy)=-21.633
+[16]   BRCA: 10636 cells, mean_enr(disease)=9.244 mean_enr(healthy)=-30.595
+[16]   cirrhosis: 31406 cells, mean_enr(disease)=5.280 mean_enr(healthy)=-21.061
+[16]   CRC: 27878 cells, mean_enr(disease)=4.584 mean_enr(healthy)=-26.759
+[16]   sepsis: 43205 cells, mean_enr(disease)=5.359 mean_enr(healthy)=-27.512
+[16]   HNSCC: 13707 cells, mean_enr(disease)=5.127 mean_enr(healthy)=-26.117
+[16]   HBV: 24753 cells, mean_enr(disease)=5.579 mean_enr(healthy)=-28.103
+[16]   MS: 36992 cells, mean_enr(disease)=5.437 mean_enr(healthy)=-22.190
+[16]   NPC: 29267 cells, mean_enr(disease)=4.092 mean_enr(healthy)=-21.043
+[16]   HIV: 10262 cells, mean_enr(disease)=11.037 mean_enr(healthy)=-31.556
+[16]   COVID: 230281 cells, mean_enr(disease)=4.777 mean_enr(healthy)=-13.832
+[16]   flu: 4991 cells, mean_enr(disease)=8.080 mean_enr(healthy)=-30.602
+[16]   MG: 28229 cells, mean_enr(disease)=5.818 mean_enr(healthy)=-24.562
+[16] per-cell enrichment written for all diseases
+[16]     RA gene direction: atlases=['B'], replicated_genes=0
+[16]     PSA gene direction: atlases=['B'], replicated_genes=0
+[16]     CD gene direction: atlases=['B'], replicated_genes=0
+[16]     UC gene direction: atlases=['B'], replicated_genes=0
+[16]     PS gene direction: atlases=['B'], replicated_genes=0
+[16]     SLE gene direction: atlases=['B', 'C'], replicated_genes=1776
+[16]     asthma gene direction: atlases=['B'], replicated_genes=0
+[16]     COPD gene direction: atlases=['B'], replicated_genes=0
+[16]     BRCA gene direction: atlases=['B'], replicated_genes=0
+[16]     cirrhosis gene direction: atlases=['B'], replicated_genes=0
+[16]     CRC gene direction: atlases=['B'], replicated_genes=0
+[16]     sepsis gene direction: atlases=['B'], replicated_genes=0
+[16]     HNSCC gene direction: atlases=['B'], replicated_genes=0
+[16]     HBV gene direction: atlases=['B'], replicated_genes=0
+[16]     MS gene direction: atlases=['B', 'C'], replicated_genes=1743
+[16]     NPC gene direction: atlases=['B'], replicated_genes=0
+[16]     HIV gene direction: atlases=['B'], replicated_genes=0
+[16]     COVID gene direction: atlases=['B'], replicated_genes=0
+[16]     flu gene direction: atlases=['B'], replicated_genes=0
+[16]     MG gene direction: atlases=['C'], replicated_genes=0
+[16] DONE

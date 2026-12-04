@@ -1,0 +1,29 @@
+CSV rows: 2327742
+CSV_DONE
+Ast: n=148201 cells 427 donors | AD beta=-0.00202 se=0.00227 df=396 t=-0.89 p=0.373
+Exc: n=1032749 cells 427 donors | AD beta=-0.00033 se=0.00079 df=422 t=-0.43 p=0.671
+Inh: n=329379 cells 423 donors | AD beta=-0.00086 se=0.00100 df=393 t=-0.86 p=0.389
+Mic: n=76310 cells 423 donors | AD beta=0.00189 se=0.00192 df=397 t=0.98 p=0.326
+Oli: n=637391 cells 427 donors | AD beta=0.00601 se=0.00386 df=421 t=1.56 p=0.12
+Opc: n=90939 cells 427 donors | AD beta=0.00258 se=0.00224 df=420 t=1.16 p=0.249
+Vas: n=12773 cells 409 donors | AD beta=0.00000 se=0.00177 df=280 t=0.00 p=0.998
+=== FINAL ===
+          cell_type n_cells n_donor       AD_beta        AD_se    AD_df
+Estimate        Ast  148201     427 -2.021993e-03 0.0022681077 396.1582
+Estimate1       Exc 1032749     427 -3.343226e-04 0.0007853636 421.7337
+Estimate2       Inh  329379     423 -8.628719e-04 0.0009996940 393.1450
+Estimate3       Mic   76310     423  1.886460e-03 0.0019166072 396.7605
+Estimate4       Oli  637391     427  6.008996e-03 0.0038554845 420.9265
+Estimate5       Opc   90939     427  2.582733e-03 0.0022356231 419.6107
+Estimate6       Vas   12773     409  3.349332e-06 0.0017744314 279.6712
+                  AD_t      AD_p    AD_FDR
+Estimate  -0.891489023 0.3732080 0.5440245
+Estimate1 -0.425691450 0.6705498 0.7823082
+Estimate2 -0.863136071 0.3885889 0.5440245
+Estimate3  0.984270450 0.3255824 0.5440245
+Estimate4  1.558557858 0.1198526 0.5440245
+Estimate5  1.155263099 0.2486401 0.5440245
+Estimate6  0.001887552 0.9984953 0.9984953
+POOLED AD: beta=0.00040 se=0.00175 df=420 t=0.23 p=0.819
+ALL_DONE
+EXIT_0

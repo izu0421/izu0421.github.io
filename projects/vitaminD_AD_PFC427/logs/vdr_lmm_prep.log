@@ -1,0 +1,10 @@
+scores: (2580107, 5) ann: (2327742, 9)
+ann cols: ['cellName', 'score', 'Major_Cell_Type', 'Cell_Type', 'Individual', 'sex_male', 'AD', 'sex', 'grp']
+ann id col: cellName
+merged: (2327742, 14)
+LMM input: (2327742, 9) donors: 427
+score_panel mean AD=0.7969 Ctrl=0.8024
+score_chea mean AD=0.8602 Ctrl=0.8600
+score_canon mean AD=0.1686 Ctrl=0.1591
+PREP_DONE
+EXIT_0

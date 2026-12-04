@@ -1,0 +1,8 @@
+[22] loading enrichment parquet (enr_MS)
+[22] loading v2 (backed)
+[22]   atlas B: MS=8652 HC=40000 scored 17165 genes
+[22]   atlas C: MS=28340 HC=20436 scored 17165 genes
+[22] replicated=103, contamination_dropped=45, clean=58
+[22] TOP UP (clean): ['MALAT1', 'TMSB4X', 'HLA-B', 'S1PR4', 'POLR2J3', 'NOP53', 'CYBA', 'UQCRHL', 'TTC19', 'SBF2', 'LTB', 'CORO1A', 'LRCH4', 'FOXK1', 'HLA-A']
+[22] TOP DOWN (clean): ['UBE2V1', 'CD3E', 'PPDPF', 'MIF', 'PRKCQ-AS1', 'C12orf57', 'CRIP1', 'TXNIP', 'TSC22D3', 'SNHG5', 'FAU', 'SNHG6', 'SNHG29', 'TMSB10', 'EEF1G']
+[22] DONE

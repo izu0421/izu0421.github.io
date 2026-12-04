@@ -1,0 +1,190 @@
+Seed set to 0
+[19] loading cd4_BC_singlecell_v2.h5ad
+[19] 1,884,217 cells x 17,165 genes
+[19] SUBSAMPLE: 405,334 cells (all C=103,153 + B=302,181)
+[19] label counts:
+scanvi_labels
+Unknown    302181
+Tnaive      59043
+Tcm         24374
+Tem          7148
+Treg         6880
+Temra        5708
+[19] HVG subset: 2000 genes
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/data/fields/_arraylike_field.py:425: UserWarning: Category 507 in adata.obs['donor'] has fewer than 3 cells. Models may not train properly.
+  mapping = _make_column_categorical(df, key, key, categorical_dtype=categorical_dtype)
+[19] training scVI (donor+atlas covariates)
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/dataloaders/_data_splitting.py:258: UserWarning: 1 cells moved from training set to validation set. if you want to avoid it please use train_size parameter during train.
+  self.n_train, self.n_val = validate_data_split(
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+You are using a CUDA device ('NVIDIA H100 NVL') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [1]
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+Training:   0%|          | 0/20 [00:00<?, ?it/s]Epoch 1/20:   0%|          | 0/20 [00:00<?, ?it/s]Epoch 1/20:   5%|▌         | 1/20 [00:28<08:56, 28.26s/it]Epoch 1/20:   5%|▌         | 1/20 [00:28<08:56, 28.26s/it, v_num=1, train_loss=486]Epoch 2/20:   5%|▌         | 1/20 [00:28<08:56, 28.26s/it, v_num=1, train_loss=486]Epoch 2/20:  10%|█         | 2/20 [00:55<08:22, 27.92s/it, v_num=1, train_loss=486]Epoch 2/20:  10%|█         | 2/20 [00:55<08:22, 27.92s/it, v_num=1, train_loss=456]Epoch 3/20:  10%|█         | 2/20 [00:55<08:22, 27.92s/it, v_num=1, train_loss=456]Epoch 3/20:  15%|█▌        | 3/20 [01:30<08:47, 31.01s/it, v_num=1, train_loss=456]Epoch 3/20:  15%|█▌        | 3/20 [01:30<08:47, 31.01s/it, v_num=1, train_loss=450]Epoch 4/20:  15%|█▌        | 3/20 [01:30<08:47, 31.01s/it, v_num=1, train_loss=450]Epoch 4/20:  20%|██        | 4/20 [02:06<08:48, 33.05s/it, v_num=1, train_loss=450]Epoch 4/20:  20%|██        | 4/20 [02:06<08:48, 33.05s/it, v_num=1, train_loss=448]Epoch 5/20:  20%|██        | 4/20 [02:06<08:48, 33.05s/it, v_num=1, train_loss=448]Epoch 5/20:  25%|██▌       | 5/20 [02:50<09:12, 36.87s/it, v_num=1, train_loss=448]Epoch 5/20:  25%|██▌       | 5/20 [02:50<09:12, 36.87s/it, v_num=1, train_loss=447]Epoch 6/20:  25%|██▌       | 5/20 [02:50<09:12, 36.87s/it, v_num=1, train_loss=447]Epoch 6/20:  30%|███       | 6/20 [03:29<08:48, 37.77s/it, v_num=1, train_loss=447]Epoch 6/20:  30%|███       | 6/20 [03:29<08:48, 37.77s/it, v_num=1, train_loss=446]Epoch 7/20:  30%|███       | 6/20 [03:29<08:48, 37.77s/it, v_num=1, train_loss=446]Epoch 7/20:  35%|███▌      | 7/20 [04:09<08:19, 38.45s/it, v_num=1, train_loss=446]Epoch 7/20:  35%|███▌      | 7/20 [04:09<08:19, 38.45s/it, v_num=1, train_loss=446]Epoch 8/20:  35%|███▌      | 7/20 [04:09<08:19, 38.45s/it, v_num=1, train_loss=446]Epoch 8/20:  40%|████      | 8/20 [04:45<07:29, 37.49s/it, v_num=1, train_loss=446]Epoch 8/20:  40%|████      | 8/20 [04:45<07:29, 37.49s/it, v_num=1, train_loss=445]Epoch 9/20:  40%|████      | 8/20 [04:45<07:29, 37.49s/it, v_num=1, train_loss=445]Epoch 9/20:  45%|████▌     | 9/20 [05:21<06:47, 37.08s/it, v_num=1, train_loss=445]Epoch 9/20:  45%|████▌     | 9/20 [05:21<06:47, 37.08s/it, v_num=1, train_loss=445]Epoch 10/20:  45%|████▌     | 9/20 [05:21<06:47, 37.08s/it, v_num=1, train_loss=445]Epoch 10/20:  50%|█████     | 10/20 [06:00<06:15, 37.56s/it, v_num=1, train_loss=445]Epoch 10/20:  50%|█████     | 10/20 [06:00<06:15, 37.56s/it, v_num=1, train_loss=445]Epoch 11/20:  50%|█████     | 10/20 [06:00<06:15, 37.56s/it, v_num=1, train_loss=445]Epoch 11/20:  55%|█████▌    | 11/20 [06:41<05:49, 38.85s/it, v_num=1, train_loss=445]Epoch 11/20:  55%|█████▌    | 11/20 [06:41<05:49, 38.85s/it, v_num=1, train_loss=445]Epoch 12/20:  55%|█████▌    | 11/20 [06:41<05:49, 38.85s/it, v_num=1, train_loss=445]Epoch 12/20:  60%|██████    | 12/20 [07:20<05:10, 38.87s/it, v_num=1, train_loss=445]Epoch 12/20:  60%|██████    | 12/20 [07:20<05:10, 38.87s/it, v_num=1, train_loss=445]Epoch 13/20:  60%|██████    | 12/20 [07:20<05:10, 38.87s/it, v_num=1, train_loss=445]Epoch 13/20:  65%|██████▌   | 13/20 [08:02<04:39, 39.86s/it, v_num=1, train_loss=445]Epoch 13/20:  65%|██████▌   | 13/20 [08:02<04:39, 39.86s/it, v_num=1, train_loss=445]Epoch 14/20:  65%|██████▌   | 13/20 [08:02<04:39, 39.86s/it, v_num=1, train_loss=445]Epoch 14/20:  70%|███████   | 14/20 [08:40<03:54, 39.04s/it, v_num=1, train_loss=445]Epoch 14/20:  70%|███████   | 14/20 [08:40<03:54, 39.04s/it, v_num=1, train_loss=445]Epoch 15/20:  70%|███████   | 14/20 [08:40<03:54, 39.04s/it, v_num=1, train_loss=445]Epoch 15/20:  75%|███████▌  | 15/20 [09:19<03:15, 39.08s/it, v_num=1, train_loss=445]Epoch 15/20:  75%|███████▌  | 15/20 [09:19<03:15, 39.08s/it, v_num=1, train_loss=445]Epoch 16/20:  75%|███████▌  | 15/20 [09:19<03:15, 39.08s/it, v_num=1, train_loss=445]Epoch 16/20:  80%|████████  | 16/20 [09:54<02:32, 38.07s/it, v_num=1, train_loss=445]Epoch 16/20:  80%|████████  | 16/20 [09:54<02:32, 38.07s/it, v_num=1, train_loss=445]Epoch 17/20:  80%|████████  | 16/20 [09:54<02:32, 38.07s/it, v_num=1, train_loss=445]Epoch 17/20:  85%|████████▌ | 17/20 [10:35<01:56, 38.81s/it, v_num=1, train_loss=445]Epoch 17/20:  85%|████████▌ | 17/20 [10:35<01:56, 38.81s/it, v_num=1, train_loss=445]Epoch 18/20:  85%|████████▌ | 17/20 [10:35<01:56, 38.81s/it, v_num=1, train_loss=445]Epoch 18/20:  90%|█████████ | 18/20 [11:12<01:16, 38.40s/it, v_num=1, train_loss=445]Epoch 18/20:  90%|█████████ | 18/20 [11:12<01:16, 38.40s/it, v_num=1, train_loss=445]Epoch 19/20:  90%|█████████ | 18/20 [11:12<01:16, 38.40s/it, v_num=1, train_loss=445]Epoch 19/20:  95%|█████████▌| 19/20 [11:49<00:37, 37.72s/it, v_num=1, train_loss=445]Epoch 19/20:  95%|█████████▌| 19/20 [11:49<00:37, 37.72s/it, v_num=1, train_loss=445]Epoch 20/20:  95%|█████████▌| 19/20 [11:49<00:37, 37.72s/it, v_num=1, train_loss=445]Epoch 20/20: 100%|██████████| 20/20 [12:25<00:00, 37.44s/it, v_num=1, train_loss=445]Epoch 20/20: 100%|██████████| 20/20 [12:25<00:00, 37.44s/it, v_num=1, train_loss=445]`Trainer.fit` stopped: `max_epochs=20` reached.
+Epoch 20/20: 100%|██████████| 20/20 [12:25<00:00, 37.29s/it, v_num=1, train_loss=445]
+[19] training scANVI
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/data/fields/_arraylike_field.py:425: UserWarning: Category 507 in adata.obs['donor'] has fewer than 3 cells. Models may not train properly.
+  mapping = _make_column_categorical(df, key, key, categorical_dtype=categorical_dtype)
+[34mINFO    [0m Training for [1;36m15[0m epochs.                                                
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/dataloaders/_data_splitting.py:431: UserWarning: Last batch will have a small size of 1 samples. Consider changing settings.batch_size or batch_size in model.train from currently 128 to avoid errors during model training.
+  self.n_train, self.n_val = validate_data_split(
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [1]
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+Training:   0%|          | 0/15 [00:00<?, ?it/s]Epoch 1/15:   0%|          | 0/15 [00:00<?, ?it/s]Exception raised during training. <class 'NameError'> Expected more than 1 value per channel when training, got input size torch.Size([1, 128])
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/cell2network/scripts/19_scanvi_integrate.py", line 170, in <module>
+    main()
+  File "/data/yzy21/yy/cs/cell2network/scripts/19_scanvi_integrate.py", line 111, in main
+    lvae.train(max_epochs=SCANVI_EPOCHS, n_samples_per_label=100,
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/model/base/_training_mixin.py", line 488, in train
+    return runner()
+           ^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/train/_trainrunner.py", line 222, in __call__
+    self._run_training_core()
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/train/_trainrunner.py", line 143, in _run_training_core
+    self.trainer.fit(self.training_plan, self.data_splitter, ckpt_path=self.ckpt_path)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/train/_trainer.py", line 228, in fit
+    super().fit(*args, **kwargs)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 538, in fit
+    call._call_and_handle_interrupt(
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 47, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 574, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 981, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py", line 1025, in _run_stage
+    self.fit_loop.run()
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 205, in run
+    self.advance()
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py", line 363, in advance
+    self.epoch_loop.run(self._data_fetcher)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 140, in run
+    self.advance(data_fetcher)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 250, in advance
+    batch_output = self.automatic_optimization.run(trainer.optimizers[0], batch_idx, kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 190, in run
+    self._optimizer_step(batch_idx, closure)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 268, in _optimizer_step
+    call._call_lightning_module_hook(
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 167, in _call_lightning_module_hook
+    output = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/core/module.py", line 1306, in optimizer_step
+    optimizer.step(closure=optimizer_closure)
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/core/optimizer.py", line 153, in step
+    step_output = self._strategy.optimizer_step(self._optimizer, closure, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py", line 238, in optimizer_step
+    return self.precision_plugin.optimizer_step(optimizer, model=model, closure=closure, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/plugins/precision/precision.py", line 122, in optimizer_step
+    return optimizer.step(closure=closure, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/optim/optimizer.py", line 526, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/optim/optimizer.py", line 81, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/optim/adam.py", line 227, in step
+    loss = closure()
+           ^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/plugins/precision/precision.py", line 108, in _wrap_closure
+    closure_result = closure()
+                     ^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 144, in __call__
+    self._result = self.closure(*args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 129, in closure
+    step_output = self._step_fn()
+                  ^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/loops/optimization/automatic.py", line 317, in _training_step
+    training_step_output = call._call_strategy_hook(trainer, "training_step", *kwargs.values())
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py", line 319, in _call_strategy_hook
+    output = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py", line 390, in training_step
+    return self.lightning_module.training_step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/train/_trainingplans.py", line 954, in training_step
+    _, _, loss_output = self.forward(full_dataset, loss_kwargs=input_kwargs)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/train/_trainingplans.py", line 299, in forward
+    return self.module(
+           ^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_decorators.py", line 33, in auto_transfer_args
+    return fn(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_base_module.py", line 203, in forward
+    return _generic_forward(
+           ^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_base_module.py", line 766, in _generic_forward
+    inference_outputs = module.inference(**inference_inputs, **inference_kwargs)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_decorators.py", line 33, in auto_transfer_args
+    return fn(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_base_module.py", line 304, in inference
+    return self._regular_inference(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/base/_decorators.py", line 33, in auto_transfer_args
+    return fn(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/module/_vae.py", line 390, in _regular_inference
+    qz, z = self.z_encoder(encoder_input, batch_index, *categorical_input)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/nn/_base_components.py", line 301, in forward
+    q = self.encoder(x, *cat_list)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/scvi/nn/_base_components.py", line 191, in forward
+    x = layer(x)
+        ^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/modules/batchnorm.py", line 194, in forward
+    return F.batch_norm(
+           ^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/functional.py", line 2841, in batch_norm
+    _verify_batch_size(input.size())
+  File "/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/torch/nn/functional.py", line 2806, in _verify_batch_size
+    raise ValueError(
+ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 128])
+Epoch 1/15:   0%|          | 0/15 [01:08<?, ?it/s]

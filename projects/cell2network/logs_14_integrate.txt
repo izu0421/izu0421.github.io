@@ -1,0 +1,12 @@
+[14] approved HGNC symbols: 45,019
+[14] loading B_main: atlasB_main_CD4.h5ad
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/cell2network/scripts/14_integrate_cd4_BC.py", line 150, in <module>
+    main()
+  File "/data/yzy21/yy/cs/cell2network/scripts/14_integrate_cd4_BC.py", line 122, in main
+    g = to_hgnc(a, symsrc, approved)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/yy/cs/cell2network/scripts/14_integrate_cd4_BC.py", line 60, in to_hgnc
+    X = X[:, keep.values]
+             ^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'values'

@@ -1,0 +1,90 @@
+Ast DPP10                    n=  24407 | beta=-0.00011 p=0.963
+Ast GRM3                     n= 103349 | beta=-0.00262 p=0.336
+Ast TPST1                    n=  20445 | beta=-0.00669 p=0.0478
+CAMs                         n=   2317 | beta=-0.00163 p=0.649
+capEndo                      n=   3834 | beta=+0.00182 p=0.454
+Exc L2-3 CBLN2 LINC02306     n= 296000 | beta=-0.00104 p=0.208
+Exc L3-4 RORB CUX2           n= 184349 | beta=-0.00093 p=0.211
+Exc L3-5 RORB PLCH1          n=  37928 | beta=-0.00067 p=0.375
+Exc L4-5 RORB GABRG1         n=  79176 | beta=-0.00012 p=0.89
+Exc L4-5 RORB IL1RAPL2       n= 119277 | beta=-0.00029 p=0.685
+Exc L5 ET                    n=   3446 | beta=-0.00332 p=0.134
+Exc L5-6 RORB LINC02196      n=  22301 | beta=+0.00106 p=0.242
+Exc L5/6 IT Car3             n=  18352 | beta=+0.00047 p=0.559
+Exc L5/6 NP                  n=  17244 | beta=-0.00044 p=0.687
+Exc L6 CT                    n=  23002 | beta=-0.00043 p=0.614
+Exc L6 THEMIS NFIA           n=  66593 | beta=-0.00055 p=0.42
+Exc L6b                      n=  24966 | beta=-0.00061 p=0.508
+Exc NRGN                     n=  42528 | beta=+0.00124 p=0.351
+Exc RELN CHD7                n=  97587 | beta=+0.00087 p=0.594
+Fib1                         n=   2150 | beta=+0.00249 p=0.532
+Fib2                         n=    620 | beta=-0.00153 p=0.845
+Inh ALCAM TRPM3              n=  10875 | beta=-0.00118 p=0.545
+Inh CUX2 MSR1                n=  24883 | beta=-0.00018 p=0.868
+Inh ENOX2 SPHKAP             n=  12394 | beta=-0.00116 p=0.354
+Inh FBN2 EPB41L4A            n=   6768 | beta=-0.00265 p=0.0266
+Inh GPC5 RIT2                n=   4788 | beta=+0.00206 p=0.158
+Inh L1 PAX6 CA4              n=   5068 | beta=-0.00405 p=0.152
+Inh L1-2 PAX6 SCGN           n=   1614 | beta=+0.00094 p=0.75
+Inh L1-6 LAMP5 CA13          n=  15038 | beta=-0.00245 p=0.126
+Inh L3-5 SST MAFB            n=  23292 | beta=-0.00031 p=0.76
+Inh L5-6 PVALB STON2         n=   5286 | beta=-0.00048 p=0.726
+Inh L5-6 SST TH              n=   4502 | beta=-0.00177 p=0.21
+Inh L6 SST NPY               n=   1402 | beta=+0.00133 p=0.704
+Inh LAMP5 NRG1 (Rosehip)     n=  25979 | beta=-0.00104 p=0.511
+Inh LAMP5 RELN               n=   8810 | beta=-0.00185 p=0.426
+Inh PTPRK FAM19A1            n=  10428 | beta=-0.00314 p=0.172
+Inh PVALB CA8 (Chandelier)   n=  14607 | beta=-0.00265 p=0.0188
+Inh PVALB HTR4               n=  41985 | beta=-0.00159 p=0.0496
+Inh PVALB SULF1              n=  21231 | beta=-0.00022 p=0.784
+Inh RYR3 TSHZ2               n=  24219 | beta=+0.00012 p=0.943
+Inh SGCD PDE3A               n=   4006 | beta=-0.00252 p=0.324
+Inh SORCS1 TTN               n=   9602 | beta=-0.00208 p=0.477
+Inh VIP ABI3BP               n=  14440 | beta=-0.00337 p=0.147
+Inh VIP CLSTN2               n=  17616 | beta=-0.00448 p=0.0796
+Inh VIP THSD7B               n=   8209 | beta=-0.00154 p=0.295
+Inh VIP TSHZ2                n=  12337 | beta=-0.00141 p=0.456
+Mic DUSP1                    n=   7856 | beta=+0.00088 p=0.835
+Mic MKI67                    n=    508 | beta=+0.01223 p=0.165
+Mic P2RY12                   n=  60465 | beta=+0.00228 p=0.229
+Mic TPT1                     n=   4238 | beta=-0.00059 p=0.869
+Oli OPALIN                   n= 555844 | beta=+0.00628 p=0.0786
+Oli RASGRF1                  n=  81547 | beta=+0.01031 p=0.00223
+OPC DOCK5                    n=  76369 | beta=+0.00232 p=0.31
+Opc GRIA4                    n=   6582 | beta=+0.00302 p=0.37
+Opc TPST1                    n=   7988 | beta=-0.00001 p=0.997
+Per1                         n=   2587 | beta=-0.00139 p=0.727
+Per2                         n=   1411 | beta=+0.00316 p=0.485
+boundary (singular) fit: see help('isSingular')
+T cells                      n=    926 | beta=-0.00221 p=0.654
+vEndo                        n=   1027 | beta=+0.00172 p=0.656
+=== TOP 12 by p ===
+                  cell_type major n_cells n_donor      AD_beta        AD_se
+                Oli RASGRF1   Oli   81547     405  0.010312747 0.0033471828
+ Inh PVALB CA8 (Chandelier)   Inh   14607     413 -0.002652381 0.0011240342
+          Inh FBN2 EPB41L4A   Inh    6768     405 -0.002653111 0.0011913926
+                  Ast TPST1   Ast   20445     338 -0.006686366 0.0033575044
+             Inh PVALB HTR4   Inh   41985     415 -0.001585238 0.0008048321
+                 Oli OPALIN   Oli  555844     427  0.006283863 0.0035639364
+             Inh VIP CLSTN2   Inh   17616     418 -0.004477030 0.0025466468
+        Inh L1-6 LAMP5 CA13   Inh   15038     414 -0.002449533 0.0015986748
+                  Exc L5 ET   Exc    3446     384 -0.003317894 0.0022105192
+             Inh VIP ABI3BP   Inh   14440     418 -0.003367623 0.0023194945
+            Inh L1 PAX6 CA4   Inh    5068     393 -0.004054631 0.0028234938
+              Inh GPC5 RIT2   Inh    4788     401  0.002056367 0.0014540560
+    AD_df      AD_t        AD_p    AD_FDR
+ 332.7399  3.081023 0.002234978 0.1318637
+ 346.3919 -2.359698 0.018843984 0.5231403
+ 344.2772 -2.226899 0.026600357 0.5231403
+ 199.0776 -1.991469 0.047796490 0.5858068
+ 360.0733 -1.969650 0.049644640 0.5858068
+ 421.3300  1.763180 0.078594894 0.6708401
+ 361.8960 -1.758010 0.079591197 0.6708401
+ 365.8513 -1.532227 0.126330665 0.7264265
+ 374.6207 -1.500957 0.134209114 0.7264265
+ 360.4552 -1.451878 0.147405373 0.7264265
+ 303.3843 -1.436033 0.152023209 0.7264265
+ 313.8444  1.414228 0.158286097 0.7264265
+n_FDR_sig: 0 
+ALL_DONE
+EXIT_0

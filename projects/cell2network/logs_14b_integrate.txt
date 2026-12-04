@@ -1,0 +1,61 @@
+[14] approved HGNC symbols: 45,019
+[14] loading B_main: atlasB_main_CD4.h5ad
+[14]   B_main: 1,505,203 cells x 18,607 HGNC genes
+[14] loading B_val: atlasB_validation_CD4.h5ad
+[14]   B_val: 275,861 cells x 18,607 HGNC genes
+[14] loading C: atlasC_CD4.h5ad
+[14]   C: 103,153 cells x 23,138 HGNC genes
+[14] concatenating (inner join on shared genes)
+[14] merged: 1,884,217 cells x 17,165 genes
+[14] disease x atlas (cells):
+ atlas           B      C
+disease                 
+BRCA        10636      0
+CD          51502      0
+COPD        26254      0
+COVID      230281      0
+CRC         27878      0
+HBV         24753      0
+HIV         10262      0
+HNSCC       13707      0
+MG              0  28229
+MS           8652  28340
+NPC         29267      0
+PS          66478      0
+PSA         54762      0
+RA          91632      0
+SLE        185009  26148
+UC          41678      0
+asthma      23614      0
+cirrhosis   31406      0
+flu          4991      0
+healthy    805097  20436
+sepsis      43205      0
+[14] wrote /data/yzy21/yy/cs/cell2network/data/integrated/cd4_BC_singlecell.h5ad  (9,401,698,319 B)
+/data/yzy21/yy/cs/cell2network/scripts/14_integrate_cd4_BC.py:143: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  dct = merged.obs.groupby(["disease", "atlas"])["donor"].nunique().unstack(fill_value=0)
+[14] disease x atlas (donors):
+ atlas        B  C
+disease          
+BRCA         6  0
+CD          26  0
+COPD        12  0
+COVID      141  0
+CRC         14  0
+HBV         15  0
+HIV          6  0
+HNSCC       26  0
+MG           0  3
+MS           5  4
+NPC         10  0
+PS          32  0
+PSA         32  0
+RA          48  0
+SLE        174  3
+UC          22  0
+asthma      12  0
+cirrhosis    8  0
+flu         11  0
+healthy    321  3
+sepsis      39  0
+[14] DONE

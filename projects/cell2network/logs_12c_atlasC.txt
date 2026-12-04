@@ -1,0 +1,20 @@
+[12] reading h5ad obs (backed)
+[12] h5ad obs: 103,153 cells; Disease counts: {'MS': np.int64(28340), 'MG': np.int64(28229), 'SLE': np.int64(26148), 'HC': np.int64(20436)}
+[12] reading raw.tsv.gz with pyarrow (genes x cells)
+[12] pyarrow table: 36601 genes x 103153 cells
+[12] barcode overlap: 103,153 / 103,153 h5ad cells
+[12] allocating dense 103153 x 36601 float32 (~15.1 GB)
+[12]   20000/103153 cells filled
+[12]   40000/103153 cells filled
+[12]   60000/103153 cells filled
+[12]   80000/103153 cells filled
+[12]   100000/103153 cells filled
+[12] raw matrix assembled: 103153 cells x 36601 genes
+[12] raw X int-like: True min/max 0.0/254.0
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/cell2network/scripts/12_extract_cd4_atlasC.py", line 125, in <module>
+    main()
+  File "/data/yzy21/yy/cs/cell2network/scripts/12_extract_cd4_atlasC.py", line 112, in main
+    var["approved"] = genes.isin(approved).values
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'values'

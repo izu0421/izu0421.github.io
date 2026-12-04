@@ -1,0 +1,30 @@
+[18] loading id_map
+[18] loading perturb DE (backed)
+[18] perturb genes mapped to HGNC: 10282/10282
+[18] loading integrated expression v2 (backed)
+[18] shared genes: 9936
+[18] perturb signature matrix S=(33983, 9936)
+[18]   atlas B: MS=8652 HC=40000 direction computed
+[18]   atlas C: MS=28340 HC=20436 direction computed
+[18] MS direction replicated genes: 3780/9936
+[18] matching 33983 KDs to 15000 cells
+[18] placed 7874 KD-context signatures
+[18] wrote /data/yzy21/yy/cs/cell2network/data/integrated/perturb_reversal_MS.parquet (33983 rows)
+[18] top reversing KDs:
+ kd_gene  context  reversal_score_MS  n_de_genes
+ KATNIP  Stim8hr           0.041102         677
+   EIF1     Rest           0.039262         343
+    MPI  Stim8hr           0.037630        2295
+   TLN1  Stim8hr           0.036804         376
+ RPUSD3 Stim48hr           0.036349        1238
+    GPI  Stim8hr           0.035664         955
+ ATXN2L     Rest           0.035117         118
+MICOS13 Stim48hr           0.034149         134
+ SEC61B  Stim8hr           0.033928         811
+  TFB1M Stim48hr           0.033669         866
+ PPP1R7 Stim48hr           0.033577         838
+   ELP5  Stim8hr           0.033417         571
+ MRPL55 Stim48hr           0.032979          47
+   TTC4  Stim8hr           0.032598         161
+ AMBRA1 Stim48hr           0.032585         608
+[18] DONE

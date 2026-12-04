@@ -1,0 +1,21 @@
+V2 (1884217, 17165) Xdtype float32
+obs_cols ['atlas', 'subsource', 'donor', 'study', 'disease', 'subset_l1', 'subset_l2', 'sex', 'age', 'is_healthy', '_piece']
+obs_index0 SCGT00_L051_I56.3P_T0_AAACCCAAGTCCGTCG-0
+SCVI_npz_keys ['X_scVI', 'obs_index', 'atlas', 'subsource', 'donor', 'disease', 'is_healthy', 'subset_l1', 'subset_l2', 'scvi_batch']
+   X_scVI (1884217, 30) float32
+   obs_index (1884217,) object
+   atlas (1884217,) object
+   subsource (1884217,) object
+   donor (1884217,) object
+   disease (1884217,) object
+   is_healthy (1884217,) object
+   subset_l1 (1884217,) object
+   subset_l2 (1884217,) object
+   scvi_batch (1884217,) object
+percell_exists True
+percell_shape (1884217, 22)
+percell_cols ['disease', 'atlas', 'enr_RA', 'enr_PSA', 'enr_CD', 'enr_UC', 'enr_PS', 'enr_SLE', 'enr_asthma', 'enr_COPD', 'enr_BRCA', 'enr_cirrhosis', 'enr_CRC', 'enr_sepsis', 'enr_HNSCC', 'enr_HBV', 'enr_MS', 'enr_NPC', 'enr_HIV', 'enr_COVID', 'enr_flu', 'enr_MG']
+                                         disease atlas    enr_RA  enr_PSA  enr_CD  enr_UC  enr_PS  enr_SLE  enr_asthma  enr_COPD  enr_BRCA  enr_cirrhosis  enr_CRC  enr_sepsis  enr_HNSCC  enr_HBV  enr_MS  enr_NPC  enr_HIV  enr_COVID  enr_flu  enr_MG
+SCGT00_L051_I56.3P_T0_AAACCCAAGTCCGTCG-0      RA     B  5.303853      NaN     NaN     NaN     NaN      NaN         NaN       NaN       NaN            NaN      NaN         NaN        NaN      NaN     NaN      NaN      NaN        NaN      NaN     NaN
+SCGT00_L051_I52.3P_T0_AAACCCACAACTGTGT-0      RA     B  4.460909      NaN     NaN     NaN     NaN      NaN         NaN       NaN       NaN            NaN      NaN         NaN        NaN      NaN     NaN      NaN      NaN        NaN      NaN     NaN
+SCGT00_L051_I56.3P_T0_AAACCCACAAGAATGT-0      RA     B  1.090482      NaN     NaN     NaN     NaN      NaN         NaN       NaN       NaN            NaN      NaN         NaN        NaN      NaN     NaN      NaN      NaN        NaN      NaN     NaN

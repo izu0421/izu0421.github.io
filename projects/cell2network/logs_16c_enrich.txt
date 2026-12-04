@@ -1,0 +1,5 @@
+[16] loading cd4_BC_scvi.h5ad
+[16] 1,884,217 cells x 2,000 genes; X_scVI=True
+[16] sc.settings.n_jobs = 32
+[16] building kNN (k=100) on X_scVI
+[16] scoring 20 diseases: ['RA', 'PSA', 'CD', 'UC', 'PS', 'SLE', 'asthma', 'COPD', 'BRCA', 'cirrhosis', 'CRC', 'sepsis', 'HNSCC', 'HBV', 'MS', 'NPC', 'HIV', 'COVID', 'flu', 'MG']

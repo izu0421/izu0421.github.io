@@ -1,0 +1,34 @@
+[11] metadata: 1047 samples, cols=['studyID', 'chemistry', 'technology', 'patientID', 'disease', 'timepoint_replicate', 'treatmentStatus', 'therapyResponse', 'sex', 'age', 'BMI', 'binned_age', 'diseaseStatus', 'smokingStatus', 'ethnicity', 'institute', 'diseaseGroup']
+[11] main: opening INFLAMMATION_ATLAS_main_afterQC.h5ad (backed)
+[11] main: 4,918,140 cells total -> 1,505,203 CD4 cells (30.6%)
+[11] main: wrote /data/yzy21/yy/cs/cell2network/data/atlases/atlasB_natmed/cd4/atlasB_main_CD4.h5ad  shape=(1505203, 22838)
+[11] main: diseases -> {'healthy': np.int64(669704), 'COVID': np.int64(188573), 'SLE': np.int64(157434), 'RA': np.int64(68676), 'PS': np.int64(51489), 'PSA': np.int64(43466), 'UC': np.int64(41678), 'CD': np.int64(39619), 'sepsis': np.int64(35597), 'cirrhosis': np.int64(31406), 'NPC': np.int64(29267), 'CRC': np.int64(27878), 'COPD': np.int64(26254), 'HBV': np.int64(24753), 'asthma': np.int64(23614), 'HNSCC': np.int64(11254), 'BRCA': np.int64(10636), 'HIV': np.int64(10262), 'MS': np.int64(8652), 'flu': np.int64(4991)}
+[11] main: n_samples=816 n_patients=816 approved_genes=18618/22838
+[11] validation: opening INFLAMMATION_ATLAS_validation_afterQC.h5ad (backed)
+Traceback (most recent call last):
+  File "/data/yzy21/micromamba/envs/pertpy/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Level1'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/cell2network/scripts/11_extract_cd4_atlasB.py", line 130, in <module>
+    main()
+  File "/data/yzy21/yy/cs/cell2network/scripts/11_extract_cd4_atlasB.py", line 126, in main
+    results[cohort] = process(cohort, fname, meta)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/yy/cs/cell2network/scripts/11_extract_cd4_atlasB.py", line 72, in process
+    lvl1 = a.obs["Level1"].astype(str)
+           ~~~~~^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/pertpy/lib/python3.12/site-packages/pandas/core/frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/yzy21/micromamba/envs/pertpy/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Level1'

@@ -1,0 +1,12 @@
+[20] loading v2 (full, into memory)
+[20] 1,884,217 cells x 17,165 genes; X=float32
+[20] SUBSAMPLE 10%: 188,422 cells (stratified by atlas x disease)
+[20] X_scVI merged: (188422, 30)
+[20] merged 20 enrichment cols; rows with >=1 enr value: 188,422
+[20] UMAP computed: (188422, 2)
+[20] wrote umap_integrated_10pct.parquet
+[20] writing /data/yzy21/yy/cs/cell2network/data/integrated/cd4_BC_integrated_10pct.h5ad
+[20] wrote /data/yzy21/yy/cs/cell2network/data/integrated/cd4_BC_integrated_10pct.h5ad (1,019,696,026 B)
+[20] final: 188,422 cells x 17,165 genes | obsm=['X_scVI', 'X_umap'] | layers=['counts']
+[20] obs cols: ['atlas', 'subsource', 'donor', 'study', 'disease', 'subset_l1', 'subset_l2', 'sex', 'age', 'is_healthy', '_piece', 'enr_RA', 'enr_PSA', 'enr_CD', 'enr_UC', 'enr_PS', 'enr_SLE', 'enr_asthma', 'enr_COPD', 'enr_BRCA', 'enr_cirrhosis', 'enr_CRC', 'enr_sepsis', 'enr_HNSCC', 'enr_HBV', 'enr_MS', 'enr_NPC', 'enr_HIV', 'enr_COVID', 'enr_flu', 'enr_MG']
+[20] DONE

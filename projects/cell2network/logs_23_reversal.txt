@@ -1,0 +1,10 @@
+[23] clean direction: 58 genes
+[23] direction genes present in perturb: 42/58
+[23] scored 7874 KD signatures
+/data/yzy21/yy/cs/cell2network/scripts/23_reversal_clean_direction.py:91: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  out["cd4_eqtl"] = out["kd_gene"].map(gmap["cd4_eqtl"]).fillna(False)
+[23] TOP reversal (any gene): ['TMPRSS13', 'CHTF18', 'CTDSPL2', 'KHDRBS1', 'GTF3C5', 'FBRS', 'ELP4', 'VGLL4', 'UGCG', 'RBM18', 'NRAS', 'PPP1R7']
+[23] TOP reversal AT genetic targets: ['TRAF3', 'CBLB', 'ERG', 'IL2RA', 'ACTR2', 'FOXK1', 'SPRED2', 'CEP57', 'NABP1', 'UBAC1', 'TNPO1', 'ACTR2']
+[23] TOP combined (genetic-weighted): ['TRAF3', 'SPRED2', 'CBLB', 'ERG', 'IL2RA', 'TNPO1', 'CD5', 'RREB1', 'IL7R', 'BACH2', 'L3MBTL3', 'IFNGR2']
+[23] genetic-target KDs scored: 149; high-conf: 47
+[23] DONE

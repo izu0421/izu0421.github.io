@@ -1,0 +1,3 @@
+[12] reading h5ad obs (backed)
+[12] h5ad obs: 103,153 cells; Disease counts: {'MS': np.int64(28340), 'MG': np.int64(28229), 'SLE': np.int64(26148), 'HC': np.int64(20436)}
+[12] reading raw.tsv.gz (genes x cells) — this is the large step

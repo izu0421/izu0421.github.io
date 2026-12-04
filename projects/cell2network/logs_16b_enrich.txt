@@ -1,0 +1,22 @@
+[16] loading cd4_BC_scvi.h5ad
+[16] 1,884,217 cells x 2,000 genes; X_scVI=True
+[16] sc.settings.n_jobs = 32
+[16] building kNN (k=100) on X_scVI
+[16] scoring 20 diseases: ['RA', 'PSA', 'CD', 'UC', 'PS', 'SLE', 'asthma', 'COPD', 'BRCA', 'cirrhosis', 'CRC', 'sepsis', 'HNSCC', 'HBV', 'MS', 'NPC', 'HIV', 'COVID', 'flu', 'MG']
+[16]   RA: 91632 cells, mean_enr(disease)=7.574 mean_enr(healthy)=-23.900
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   PSA: 54762 cells, mean_enr(disease)=9.956 mean_enr(healthy)=-30.268
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   CD: 51502 cells, mean_enr(disease)=5.795 mean_enr(healthy)=-23.470
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   UC: 41678 cells, mean_enr(disease)=8.130 mean_enr(healthy)=-26.649
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   PS: 66478 cells, mean_enr(disease)=9.822 mean_enr(healthy)=-26.681
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   SLE: 211157 cells, mean_enr(disease)=2.817 mean_enr(healthy)=-6.192
+[16]     gene direction: atlases=['B', 'C'], replicated_genes=66
+[16]   asthma: 23614 cells, mean_enr(disease)=4.657 mean_enr(healthy)=-24.243
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   COPD: 26254 cells, mean_enr(disease)=4.516 mean_enr(healthy)=-21.625
+[16]     gene direction: atlases=['B'], replicated_genes=0
+[16]   BRCA: 10636 cells, mean_enr(disease)=9.347 mean_enr(healthy)=-30.599

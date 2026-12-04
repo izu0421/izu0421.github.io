@@ -1,0 +1,10 @@
+union genes: 656 | present in h5ad: 654
+  panel: 308/309 present
+  chea: 367/368 present
+  canon: 19/19 present
+submatrix: (2580107, 654) t=1341
+/data/yzy21/yy/cs/vitaminD_AD_PFC427/extract_vdr_response.py:21: UserWarning: Some cells have zero counts
+  sc.pp.normalize_total(sub, target_sum=1e4)
+scores saved: (2580107, 5)
+EXTRACT_DONE
+EXIT_0

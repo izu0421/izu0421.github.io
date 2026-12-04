@@ -1,0 +1,11 @@
+# data downloads + big derived objects stay out of git (see README "Not in git");
+# the small derived tables under data/ are force-added explicitly.
+data/
+*.h5ad
+*.h5mu
+# collaborator repo, cloned separately (see README)
+Perturb2Target/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

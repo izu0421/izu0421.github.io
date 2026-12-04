@@ -1,0 +1,22 @@
+Seed set to 0
+[19] loading cd4_BC_singlecell_v2.h5ad
+[19] 1,884,217 cells x 17,165 genes
+[19] label counts:
+scanvi_labels
+Unknown    1781064
+Tnaive       59043
+Tcm          24374
+Tem           7148
+Treg          6880
+Temra         5708
+[19] HVG subset: 2000 genes
+[19] training scVI (donor+atlas covariates)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+You are using a CUDA device ('NVIDIA H100 NVL') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [1]
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+/data/yzy21/micromamba/envs/cellsleuth/lib/python3.11/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:424: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+Training:   0%|          | 0/100 [00:00<?, ?it/s]Epoch 1/100:   0%|          | 0/100 [00:00<?, ?it/s]Epoch 1/100:   1%|          | 1/100 [02:50<4:41:18, 170.49s/it]Epoch 1/100:   1%|          | 1/100 [02:50<4:41:18, 170.49s/it, v_num=1, train_loss=399]Epoch 2/100:   1%|          | 1/100 [02:50<4:41:18, 170.49s/it, v_num=1, train_loss=399]Epoch 2/100:   2%|▏         | 2/100 [05:41<4:39:20, 171.03s/it, v_num=1, train_loss=399]Epoch 2/100:   2%|▏         | 2/100 [05:41<4:39:20, 171.03s/it, v_num=1, train_loss=386]Epoch 3/100:   2%|▏         | 2/100 [05:41<4:39:20, 171.03s/it, v_num=1, train_loss=386]

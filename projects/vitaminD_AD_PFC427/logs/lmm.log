@@ -1,0 +1,6 @@
+LMM input rows: 2327742 donors: 427 celltypes: 7
+PREP_DONE
+Error in library(arrow) : there is no package called ‘arrow’
+Calls: suppressMessages -> withCallingHandlers -> library
+Execution halted
+EXIT_1

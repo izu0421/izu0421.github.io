@@ -1,0 +1,8 @@
+[11] metadata: 1047 samples, cols=['studyID', 'chemistry', 'technology', 'patientID', 'disease', 'timepoint_replicate', 'treatmentStatus', 'therapyResponse', 'sex', 'age', 'BMI', 'binned_age', 'diseaseStatus', 'smokingStatus', 'ethnicity', 'institute', 'diseaseGroup']
+[11] main: output exists (7,540,766,565 B) -> SKIP
+[11] validation: opening INFLAMMATION_ATLAS_validation_afterQC.h5ad (backed)
+[11] validation: 849,922 cells total -> 275,861 CD4 cells (32.5%)
+[11] validation: wrote /data/yzy21/yy/cs/cell2network/data/atlases/atlasB_natmed/cd4/atlasB_validation_CD4.h5ad  shape=(275861, 22838)
+[11] validation: diseases -> {'healthy': np.int64(135393), 'COVID': np.int64(41708), 'SLE': np.int64(27575), 'RA': np.int64(22956), 'PS': np.int64(14989), 'CD': np.int64(11883), 'PSA': np.int64(11296), 'sepsis': np.int64(7608), 'HNSCC': np.int64(2453)}
+[11] validation: n_samples=144 n_patients=144 approved_genes=18618/22838
+[11] DONE

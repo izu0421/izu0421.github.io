@@ -1,0 +1,6 @@
+[12] reading h5ad obs (backed)
+[12] h5ad obs: 103,153 cells; Disease counts: {'MS': np.int64(28340), 'MG': np.int64(28229), 'SLE': np.int64(26148), 'HC': np.int64(20436)}
+[12] reading raw.tsv.gz header (cell barcodes)
+[12] barcode overlap: 103,153 / 103,153 h5ad cells
+[12] streaming raw counts in gene-row chunks
+[12]   10000 genes read

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --sub:#f0f2f5; --fg:#111827; --muted:#6b7280; --accent:#0d9488; --amber:#b45309; --border:#e5e7eb; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1117; --card:#1a1d27; --sub:#13161f; --fg:#f1f3f9; --muted:#9ca3af; --accent:#2dd4bf; --amber:#fbbf24; --border:#262b38; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { background:var(--bg); color:var(--fg); font:14px/1.6 Inter,system-ui,sans-serif; margin:0; padding:0 16px 3rem; }
+main { max-width:960px; margin:0 auto; }
+h1,h2,h3 { font-family:'Space Grotesk',sans-serif; }
+h1 { margin:2rem 0 .2rem; font-size:2rem; } h2 { margin-top:2.2rem; font-size:1.2rem; } h3 { margin:.2rem 0; font-size:1.05rem; }
+.tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:var(--sub); color:var(--amber); border:1px solid var(--border); }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.2rem; margin:1rem 0; }
+pre { font:12.5px/1.45 'JetBrains Mono',monospace; overflow-x:auto; margin:0; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th,td { text-align:left; padding:4px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-weight:500; }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+.muted { color:var(--muted); }
+code { font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+
+details { background:var(--card); border:1px solid var(--border); border-radius:8px; margin:.5rem 0; padding:.4rem .9rem; }
+summary { cursor:pointer; font-weight:500; }
+ul.files { list-style:none; padding-left:.5rem; font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+.sz { color:var(--muted); font-size:12px; }
+img.fig { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
+</style>
+</head>
+<body><main>
+
+<h1>Projects</h1>
+<p class=muted>Archive of retired and paused projects: what each tried, how far it got, and where the code and data live.</p>
+
+<div class=card>
+<h3><a href="cell2network/">cell2network</a> <span class=tag>retired · Jul 2026</span></h3>
+<p>Reverse pathogenic CD4 T-cell states with genome-wide CRISPRi knockdowns to nominate repurposable drugs
+(hackathon). Stages 1–2 ran for MS; the agent, drug-mapping and validation stages never ran. Full archive on this site.</p>
+</div>
+
+<div class=card>
+<h3><a href="cellsleuth/">CellSleuth</a> <span class=tag>paused · Dec 2026</span></h3>
+<p>Clinical-genomics agent grounded in a 6.5M-PBMC inflammation atlas: an LLM orchestrator over ~25 typed tools
+(GWAS, eQTL, ChEMBL, Open Targets, AlphaGenome) with a verification stage, plus a scGPT→LLM cell-language adapter.</p>
+</div>
+
+<div class=card>
+<h3><a href="xenium_annotator/">Xenium annotator / jepa</a> <span class=tag>retired · Dec 2026</span></h3>
+<p>Five attempts to make Xenium protein images useful: VLM SIGNAL/NOISE calling per stain (v0–v2) and cross-modal
+image↔RNA JEPAs (v1 Qwen-VL, v2 frozen encoders). None beat the simple baselines.</p>
+</div>
+
+<div class=card>
+<h3><a href="vitaminD_AD_PFC427/">Vitamin D pathway × AD (PFC427)</a> <span class=tag>exploratory · Aug 2026</span></h3>
+<p>VDR response in 2.33M ROSMAP cortex nuclei: higher in AD oligodendrocytes (FDR 0.006), but a vitamin D score does
+not predict AD at the donor level (OR 1.06, p 0.66).</p>
+</div>
+
+</main></body></html>

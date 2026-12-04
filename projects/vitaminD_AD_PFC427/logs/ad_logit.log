@@ -1,0 +1,10 @@
+age_death uniques: ['90+', '(80,85]', '(85,90]', '(70,75]', '(75,80]']
+age valid: 155 of 427
+cells with age after map: 833525 of 2327742 | donors w/ age: 155
+pseudobulk rows: 0 donors: 0 celltypes: 0
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/vitaminD_AD_PFC427/ad_logit2.py", line 34, in <module>
+    assert len(pb)>0 and pb.vitD_z.notna().all() and pb.age_z.notna().all(),"empty/NaN design"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: empty/NaN design
+EXIT_1

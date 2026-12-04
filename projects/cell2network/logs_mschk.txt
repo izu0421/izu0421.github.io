@@ -1,0 +1,7 @@
+obs cols: ['Level1', 'Level2', 'age', 'cellID', 'cohort', 'disease', 'diseaseGroup', 'diseaseStatus', 'patientID', 'sampleID', 'sex', 'studyID', 'technology', 'therapyResponse', 'timepoint_replicate', 'treatmentStatus']
+MS: 8652 cells, 1 studies, 5 donors; top: {'Schafflick2020': 8652}
+healthy: 669704 cells, 12 studies, 270 donors; top: {'Terekhova2023': 454108, 'Perez2022': 113253, 'COMBAT2022': 30836, 'SCGT02': 18682, 'SCGT00': 15462}
+SLE: 157434 cells, 2 studies, 142 donors; top: {'Perez2022': 120635, 'SCGT00': 36799}
+RA: 68676 cells, 1 studies, 38 donors; top: {'SCGT00': 68676}
+UC: 41678 cells, 1 studies, 22 donors; top: {'SCGT00': 41678}
+CHK_DONE

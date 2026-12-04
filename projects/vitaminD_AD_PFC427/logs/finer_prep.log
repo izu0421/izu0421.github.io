@@ -1,0 +1,6 @@
+/data/yzy21/yy/cs/vitaminD_AD_PFC427/lmm_finer_prep.py:25: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  "n_AD_donor":g.apply(lambda x: x[x.AD==1].Individual.nunique()),
+/data/yzy21/yy/cs/vitaminD_AD_PFC427/lmm_finer_prep.py:26: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  "n_Ctrl_donor":g.apply(lambda x: x[x.AD==0].Individual.nunique())}).sort_values("n_cells",ascending=False)
+n_finer: 63 | kept: 59 | input rows: 2326598
+PREP_DONE

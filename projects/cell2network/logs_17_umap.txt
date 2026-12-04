@@ -1,0 +1,12 @@
+[17] loading cd4_BC_scvi.h5ad; n_jobs=32
+[17] 1,884,217 cells; X_scVI=True
+[17] subsampled to 253,153 cells (all C=103,153 + B=150,000)
+[17] wrote /data/yzy21/yy/cs/cell2network/data/integrated/umap_BC_coords.parquet (5,904,684 B), 253,153 cells
+[17] atlasC cluster_L1:
+ subset_l1
+Tnaive    59043
+Tcm       24374
+Tem        7148
+Treg       6880
+Temra      5708
+[17] DONE

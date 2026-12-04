@@ -1,0 +1,3 @@
+[16] loading cd4_BC_scvi.h5ad
+[16] 1,884,217 cells x 2,000 genes; X_scVI=True
+[16] building kNN (k=200) on X_scVI

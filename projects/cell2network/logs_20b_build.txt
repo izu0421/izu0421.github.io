@@ -1,0 +1,10 @@
+[20] loading v2 (full, into memory)
+[20] 1,884,217 cells x 17,165 genes; X=float32
+[20] SUBSAMPLE 10%: 188,422 cells (stratified by atlas x disease)
+Traceback (most recent call last):
+  File "/data/yzy21/yy/cs/cell2network/scripts/20_build_integrated_h5ad.py", line 114, in <module>
+    main()
+  File "/data/yzy21/yy/cs/cell2network/scripts/20_build_integrated_h5ad.py", line 64, in main
+    assert set(scvi_idx) == set(obs_idx), "scVI npz barcodes differ from v2 cells"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: scVI npz barcodes differ from v2 cells
