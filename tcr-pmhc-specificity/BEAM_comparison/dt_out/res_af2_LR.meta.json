@@ -1,0 +1,8 @@
+{
+  "model_type": "logistic_regression",
+  "n_models": 100,
+  "features": [
+    "pmhc_tcr_pae",
+    "model_2_ptm_ft4_plddt"
+  ]
+}

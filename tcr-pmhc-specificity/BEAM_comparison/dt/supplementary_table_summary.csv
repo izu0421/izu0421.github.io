@@ -1,0 +1,6 @@
+data_type,antigen_source,role,n_complexes,n_positive,n_negative,n_unknown,n_unique_peptides,n_unique_mhc,mean_pmhc_tcr_pae
+restricted_motifs,EBV / flu cell2TCR restricted motifs,Validation,36484,0,0,36484,4994,3,7.71
+BEAM_training,EBV / CMV / Influenza (BEAM assay),Model training (binders),9012,1769,7243,0,17,3,7.8
+SARS_CoV_2_enriched,SARS-CoV-2 enriched repertoire,Query / test prediction,8692,0,0,8692,949,4,7.69
+insilico_negative,BEAM TCRs with decoy peptides,Training negative controls,1340,0,1340,0,15,4,7.29
+TOTAL,,,55528,1769,8583,45176,5952,6,

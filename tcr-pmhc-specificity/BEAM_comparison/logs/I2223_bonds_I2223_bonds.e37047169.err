@@ -1,0 +1,1230 @@
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_3yn0g5_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppgg8lxg_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjfday4dg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9p1n2vps.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2kjfez5s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5smxuo72.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp03onzz5a.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpe5v_nj72.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwn5fshaw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt4lbxjt3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplfn32a9s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphq4xr507.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1erdx_sl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptkt7tl3s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpl06e3d8t.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpca8iko50.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppfov05bo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpo8wtf673.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw15vluy_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpj_panz3_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_btaowwm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsr2n4wnp.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpva04x5ru.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz2i83me8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpq70uuliy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkg_mze8u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp325s7j5k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpi7c3ovh1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb8zqqddh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpamp1llcn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpixouv4kn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8a8_6r7c.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplzdtb_qe.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp26s7c7a_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsl69tqeb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvem3a2xj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpblpcg55c.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgc43bjpl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplinwlc5p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpegone5j9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmperx64q6y.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptgrp6eex.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8m94bvu8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxjt1w7yg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp66l8u2a8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5pqj1z_z.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvm9snirh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4_wwyhtc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjq7og9z4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_cqyivvx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:50:33] Explicit valence for atom # 24 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv1tu5ipy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprpxz_06q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_rwakc0e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8fyveqfx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpx6dsqu0q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdzb2kajy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpu_h_dh99.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp582tcn6h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppym2vzxr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnckymu3w.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwm4_24fx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1trun15n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb9up_s1l.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpryvbralp.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpr03h98jz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkb6y8th8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/plip/basic/supplemental.py:102: RuntimeWarning: invalid value encountered in arccos
+  angle = np.arccos(dm / cm)  # Round here to prevent floating point errors
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvinersox.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6z0a01p2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpng7yz3ky.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw1k9or7m.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz9oql85e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmbdf3jm6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmph_4pw1np.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpen3ahbff.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsbc1qdx8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw5pxeucn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8ttx17ol.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgnwqg12l.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpaw9yxsy4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3ckfggws.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_78kz9os.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfm2hkx_u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp646j4i3f.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2c4knx3x.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7g3jlt9b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpklmnm1b9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgp6gyrv1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzmre9a6g.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv7qeeeuf.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsv4h2kd5.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp380hirbg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt6ju_z7w.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjt8atnxj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7lxgsb88.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_quwr6rb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt2uulg74.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpek_k1bc9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0ien2zp9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyai5i0dk.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzqymt974.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzo3ifn6q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkungrlrj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmparo9k0z3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptt61794s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppczo9d9s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyt_av6yx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp83rmv100.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp90ydgw20.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp63x3l__n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_ljw_juh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpo9ptywyr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpli3ss2id.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5tb8ap2i.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpy_psujtj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9codyph6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7pd8i8mq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpi9wos3kv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcyn_yojw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgcw31dwi.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfviqa6l5.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzcnwfn4u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6x6otd70.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxi546zzc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpx_inv9nw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6novynql.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvd3t2pkz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7bne7r9d.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpuk_pwo2s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_b8mdb4t.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjqfe4mwz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4fi778zc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqa6lzofg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_ffc052t.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2bg7nx4s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpobyvrzyj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwdr72cl_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcw5mc0qb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpajrdxn5h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:51:06] Explicit valence for atom # 33 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5xzzu3er.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1ub5k4kq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqbyf4ym4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpbw4vp3_x.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpun353nfb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp03xv7r3h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpu3i3bk3k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkzffwigy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1v2h8tuh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9bqogcwn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpctawlze1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptcl4er5h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp37hlzz96.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwn5x6x06.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpff4v45jj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwu812_ir.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpojwb0mia.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplyvf0o45.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8lzy81yl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsmrlfmuq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp022zu8qu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg5laleyt.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphirflfje.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv2g1m94u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2q9o79cg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3_r__1q9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpghkxhai7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp07gq62bs.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv0j1gndi.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpev9a35t4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptf9w37_r.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpre87xxts.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg8p4hzb_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwspyt0vh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpoux47wwj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcr0taxf1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpc0ycq6cd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3y3bojpu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp820l2cvm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4p1pcu4e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpohggxulv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7wkabig_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplwmmhlz9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpoh0u37v6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpu78rmuff.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpueih840q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpi6u8l27l.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz0bt9b3n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb1msqr2k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3dsvqvd7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1syqttv0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2w7p_k79.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp44fr6cbc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp20ywsuic.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjs3so1_3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpynw2_bhq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp795_jlhz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpysbu86lh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd18sjonr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgcfx9_up.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp35h8ud2y.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp17625c51.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpx1zb02rr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_ig3g3d9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmputpf86xn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpc7jp2htk.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1o0mwi35.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpaqnbnsxg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjeuk2pob.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt2ynoxsk.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt1oj_qes.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpc7t_9_x_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpucwogf2e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkrfk_s6y.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfzg1v0is.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb_dexje3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzfy6qitn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppcgqao64.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6ub8n063.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzsuli0pl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpn3ko5qna.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6egxq5lu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8n8anfl1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp91o7yaj7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpms6kqwwd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqmcmjnpo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb1z41_n6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp97m8f2v7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpc5e3ubqs.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1xskp286.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpugh39b07.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprhobg5xx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz165s50l.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpam4prhsl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfmhevh9i.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4ntd66lo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmps_cvn0ut.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6him4_fw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpec82i37u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwd0v92l2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4mvcc5md.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp98cs_dw0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpl6weqztv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6ev6sm90.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpy0e922fd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvp9lc4fu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz4f3g1df.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfcvb_a2v.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp24bvhin8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnsx0klfa.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp50u6five.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdrcjydhr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8gvo7tph.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv6tcoxok.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpezi9m23f.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:51:57] Explicit valence for atom # 15 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz8k741e_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxq6vnz46.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmrgbzx8h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptyqet_8m.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6nxx03ie.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp97qfnjky.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_ji5z6j6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyf68etsc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprvsieq29.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_ujqp_sy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfgmewzyh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpi4x6tpzl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt9rohgps.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6errgxqy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzlc0__g4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7nrnhtrg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2yfm4aph.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp57967nkd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:08] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdvcvj8z8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_wx1lddo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:09] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyy_9mqt3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp79479vl6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:10] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpiseoncn1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6la1ll2i.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpje6ujyc7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpitynjfsz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmytv9rzh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpj15mt4tl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmvsadj_k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:12] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7italkap.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:12] Explicit valence for atom # 59 O, 3, is greater than permitted
+[13:52:13] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp222s8xd1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpk9sr2hr8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:13] Explicit valence for atom # 59 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcz34wr_b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplfqdsfgs.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp629ubpi6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp95b0pdlj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphfk7r1p9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqhck5xlj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1xf1vrta.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpup51h8gw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp83g876v3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjpzr8xag.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5yehyccz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpp1hurd7e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpu1lrwtkl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkxlcibs2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmk8o4t3q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptswe080e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjg2axe42.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:19] Explicit valence for atom # 23 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpshdkhbki.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp20_kif3f.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprz97nujq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:21] Explicit valence for atom # 23 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpru6tn00_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:22] Explicit valence for atom # 37 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpj6314a3b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpttoplk_c.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5tlgi4fi.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:22] Explicit valence for atom # 23 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyw1s6a51.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4xo4o8i_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpr5w_xv1j.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:23] Explicit valence for atom # 23 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp927olukb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpr5e4ti4i.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkzq0d6pn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpysbxlt09.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:26] Explicit valence for atom # 23 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpp0d0tjwa.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:26] Explicit valence for atom # 30 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5p46oqo_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:27] Explicit valence for atom # 30 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgkztf4xa.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0_1n1sxh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw7qzh8kd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpolpxxmou.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3oych7zq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpp4crotys.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6alc5sg7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7ad6qeyt.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsod1dzl3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplemzxgnl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpev80zf2b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmmox4ya9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgk6g252e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphinxlh8p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp94j_5rjs.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsuvmbn0n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmps4fxtook.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb80vre6e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplghf694z.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjhl0_3wn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnsa5k11i.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdwm_hjiy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0acjezqr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpac105do0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3ppjwksz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpq5a4ke7f.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8ujnobwt.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2918rr14.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0t67v4ka.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpm1fjjiix.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpx0oihac1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4vkwhscq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0xprfy_s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpicvshyu8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmppo2ur1hv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfqzgdnfn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd4bom81_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9hlzd91x.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpjz036j4p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzfsl6i_c.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9wlr44i_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:52:53] Explicit valence for atom # 25 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpe0b12y8g.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkt62q35p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdhmqg6xk.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvy6gubhv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmph4lqiv9v.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpl4l4q6qi.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfwu3e1h6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpid2iw1_p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt_4vbdj0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcjfz0udb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1n84gkqv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprhud3jzz.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxr9n4inl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg_6w1evq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg47wx5j8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpm86zxddq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpuekbsb9n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphm30fxjr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6pclrals.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsts1960f.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw4ix_h_k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpigavfceo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpbmv0l7ux.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpft3711jb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpczyzjmbd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz2w_oq9d.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyc8r8odo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvzzk2ang.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0eo8ute6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw2b999fw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpof49m2nb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwqf75rou.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqjhvi23u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmxuy7l8k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6y0wyazc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpj6crppsn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7djuwxjw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp26v2tfs4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsilar26b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpue0cx03j.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv60k1peh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2z7pp078.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2ppplw35.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvzovvt3m.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp800limso.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptmnnwfiw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd3rr98mf.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxkkg65ns.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprsohbrm7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprmxv_rr5.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprjfncwo7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd368ycld.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqj9whgkd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkzxowvj0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpi62nj8_o.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpmkx1fo_2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpges5hsu4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_7qf6pi7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp13e15xjc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphcxulodj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_pemi6eu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpszx6rpee.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp26tsxg_l.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz9hsee9w.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4qqoxfar.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8gwsx5yd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0i65gujj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxuhrcsii.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpky7_vypw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp9ymu1z1a.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpr3o37cj3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplb_rdqn3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpteolmnqd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0_xtocok.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1wiipxrh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz35uto51.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp44ouraax.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4xsgs7_h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpoo2nwbfn.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_n013s34.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb38mjsrj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpbualxpfw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplmm3qnlc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmptmx2k4gl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5yr6x7um.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdvsb3osu.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpihnx2mx4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyfblmmot.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgpbiz77u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpx7wnpqzd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpho_ajq4h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdzye31ag.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnaolt6um.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpykqje3ju.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5wj080p1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvx_hrqnb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpihrrpa3u.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4wk8by24.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp655epr3s.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg_2a0eg9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplneal21b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphz3hvj6o.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd8mf0cv0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzht4xbl_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpaoqmrfax.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0pek6m16.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5saqnrhg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkecmz4p3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8rtvit5a.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_oicj2eq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpcvrokve7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpa7k0gjnq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmps4b7mrj7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxku_5bho.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp6sy4udhp.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv538ix8w.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsh4ydx6h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp4pbwyc1b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7eve7u9e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprkyaq3l2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplsq09hch.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqel2s0v2.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpt0zalr31.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpw3v3lgwh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyx9pt0wj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyd0f2i4k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpfn6ztdn4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnkk20pxv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmph0nf7una.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpr_61na54.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7mz15l1e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmporq64wea.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdj6z2ti5.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1nduvd50.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvruzllaf.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpj7bn6k98.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0qzkg9se.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpckanyr9j.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnkrie_ld.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2h0jgtvd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpma7osjwh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp448mpgkm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2jalf_ix.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpazjgx1b8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpkw8iug98.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpgukx_pj_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprw7h105b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3o13kg0p.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxykd5gf_.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpuxbc70nw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwcj5qp3c.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpab2seq_0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpy0bo2ges.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5ly4atwa.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:09] Explicit valence for atom # 33 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7vv3tle9.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:11] Explicit valence for atom # 33 O, 3, is greater than permitted
+[13:54:12] Explicit valence for atom # 33 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplredvs6j.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmprtqhgaqr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpuppeksdm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpdf383x2e.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp41bpfe9k.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpy6f0xzq4.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnqm58_3t.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxezppk4t.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpoy21po9a.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphtzb0ky0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyo33mrpx.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpeex1id4x.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmplxdk5bgj.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp84o5na7h.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphmvpr2ev.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvjt40ofd.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:22] Explicit valence for atom # 43 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmps1z0iplc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:22] Explicit valence for atom # 35 O, 3, is greater than permitted
+[13:54:22] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpiefccy2w.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpe645ocwy.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpvtsgarvp.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz_t0sduq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3o5a4r2n.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnfubqp5j.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:24] Explicit valence for atom # 39 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnjndezjw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1z_o43rc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpyy37yhpb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp8r0q4ydi.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0_m9xpy0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpoik4iwet.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnpyso_t0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpahde7g1b.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmps4yljzj0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpauoq5zxq.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5tb_v2z8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpzqjarrxg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp278dnu31.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:28] Explicit valence for atom # 43 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp_lvsz0zw.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3ueilsd6.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpv5qy3r22.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmph56m3va0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpnbfyc8ue.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:29] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpogd62l7q.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:30] Explicit valence for atom # 35 O, 3, is greater than permitted
+[13:54:30] Explicit valence for atom # 35 O, 3, is greater than permitted
+[13:54:30] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpszbn2qsm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpft36jtvt.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp1vze30ao.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpive1s36r.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpd_4860u7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:31] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpy398ldmv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp227zn_q1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0pev7avv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphf5kkysg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp5c7m1m59.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpqn2xh989.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2dvk0f6a.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp3qu6chlb.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:33] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp77411ud7.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpwb434o30.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:34] Explicit valence for atom # 43 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpegny4ead.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:35] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpp3gbdiu5.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmped34kkbl.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpg_xzppx1.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:36] Explicit valence for atom # 35 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp319gz3jo.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:36] Explicit valence for atom # 30 O, 3, is greater than permitted
+[13:54:37] Explicit valence for atom # 47 O, 4, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp2w870rpv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpz8se_vqg.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp115r03m8.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:37] Explicit valence for atom # 39 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpn4hbeav0.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpb0uslq9x.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:40] Explicit valence for atom # 30 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmphv8jelew.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:40] Explicit valence for atom # 42 O, 4, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp852u_qmc.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp0xkwthie.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:41] Explicit valence for atom # 47 O, 3, is greater than permitted
+[13:54:41] Explicit valence for atom # 42 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp70gukvmm.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp7ga5q2lh.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpsnymcfyv.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpxaltriqp.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpff4vd8d3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+[13:54:44] Explicit valence for atom # 30 O, 3, is greater than permitted
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmp51d6yrf3.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpszbcd4pr.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")
+/rfs/project/rfs-iCNyzSAaucw/yzy21/micromamba/envs/stcrpy/lib/python3.12/site-packages/stcrpy/tcr_processing/utils/symmetry_mates.py:29: UserWarning: No symmetry mates found for /rds/project/rds-C9woKbOCf2Y/yzy21/yy/tmp/tmpm9x4j8fa.pdb.
+  warnings.warn(f"No symmetry mates found for {filename}.")

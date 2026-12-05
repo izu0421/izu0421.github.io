@@ -1,0 +1,9 @@
+{
+  "features": [
+    "tfold_lDDT_Ca",
+    "tfold_ipTM",
+    "tfold_pTM",
+    "tfold_actifptm",
+    "tfold_iptm_ptm"
+  ]
+}

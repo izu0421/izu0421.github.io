@@ -1,0 +1,4 @@
+feature_set,n_features,held_out_accuracy,held_out_roc_auc,cv_roc_auc_mean,cv_roc_auc_std
+PAE,18,0.86,0.821,0.813,0.014
+PyRosetta,6,0.708,0.568,0.561,0.025
+Combined,24,0.861,0.823,0.814,0.014

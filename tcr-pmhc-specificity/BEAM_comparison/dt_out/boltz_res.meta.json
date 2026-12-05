@@ -1,0 +1,11 @@
+{
+  "features": [
+    "boltz_complex_plddt",
+    "boltz_complex_iplddt",
+    "boltz_confidence_score",
+    "boltz_ptm",
+    "boltz_iptm",
+    "boltz_complex_pde",
+    "boltz_complex_ipde"
+  ]
+}
