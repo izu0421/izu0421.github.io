@@ -94,14 +94,27 @@ resubmitting resumes rather than refolds. Folding used ~330 A100 GPU-hours.
 
 ## What is not in this repository
 
-GitHub Pages caps a published site at 1 GB and this repository also serves
-www.yizhouyu.com, so the bulk model outputs are excluded:
+- **Raw structures** — 20,771 `.pdb` (8.5 GB) and 22,006 `.npy` PAE/pLDDT arrays
+  (4.8 GB). The per-complex summary statistics derived from them *are* here, in
+  `tcrdock/dt_out/atlas_peptide_background/collated_results.tsv`.
+- **Generated per-job SLURM scripts** from earlier folding runs — 24,993 files
+  across `tcrdock/slurms*/`, `tcrdock/immrep22_immrep23/`, `tcrdock/tcrvdb_immrep/`
+  and similar. These are machine-written by `create_tcrdock_batch_slurms.py`, one
+  per complex; the generator is here, so they are reproducible. The batch scripts
+  for *this* run are included, under `tcrdock/atlas_peptide_background_*/`.
+- **The Singularity container** (`.sif`, 13.8 GB). Its build recipe and the
+  AlphaFold patches it applies are included, under
+  `BEAM_comparison/gh_submission/container/`.
+- **Individual tables over 20 MB**, and the `_pre_ttd_removal_backup/` tree.
 
-- **raw structures** — 20,771 `.pdb` (8.5 GB) and 22,006 `.npy` PAE/pLDDT arrays
-  (4.8 GB). The per-complex summary statistics derived from them *are* included, in
-  `collated_results.tsv`.
-- **trained classifier binaries** (`.joblib`, 655 MB) and the Singularity container
-  (`.sif`, 13.8 GB).
-- individual tables over 20 MB, and backup/duplicate trees.
+Everything excluded is either regenerable from the code here or available on
+request. GitHub Pages caps a published site at 1 GB and this repository also
+serves www.yizhouyu.com, which is what sets the ceiling.
 
-Everything excluded is regenerable from the scripts above. Available on request.
+## Also here
+
+- `models/` — the trained classifier weights, xz-compressed (see `models/README.md`).
+- `session_scripts/` — ad-hoc scripts used to derive numbers quoted in the analysis
+  (COVID enrichment, netMHCpan parsing, training-overlap checks, collation). Working
+  scratch code kept for provenance, not a maintained library; several are superseded
+  iterations of each other.
