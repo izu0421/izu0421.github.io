@@ -92,29 +92,46 @@ python add_pmhc_tcr_pae_to_tsvfile.py \
 The batch generator skips any complex that already has a `pred_*` output, so
 resubmitting resumes rather than refolds. Folding used ~330 A100 GPU-hours.
 
+## Completeness
+
+Every file the notebooks read is in this repository — verified by parsing all
+71 notebooks for path literals, resolving them, and checking each against the
+tree. **54 referenced inputs, 0 missing.** The trained classifier weights are in
+`models/`.
+
+One external dependency cannot be shipped: `tcellatlas.h5ad` (24.2 GB), the
+pan-infection single-cell atlas, which is third-party data held outside this
+project. It is read only by `BEAM_comparison/previous_scripts/2_4_atlas_sarscov2_prediction.ipynb`,
+a superseded notebook; the TCR-level tables derived from it that the current
+analysis uses *are* included.
+
 ## What is not in this repository
 
 - **Raw structures** — 20,771 `.pdb` (8.5 GB) and 22,006 `.npy` PAE/pLDDT arrays
-  (4.8 GB). The per-complex summary statistics derived from them *are* here, in
-  `tcrdock/dt_out/atlas_peptide_background/collated_results.tsv`.
-- **Generated per-job SLURM scripts** from earlier folding runs — 24,993 files
-  across `tcrdock/slurms*/`, `tcrdock/immrep22_immrep23/`, `tcrdock/tcrvdb_immrep/`
-  and similar. These are machine-written by `create_tcrdock_batch_slurms.py`, one
-  per complex; the generator is here, so they are reproducible. The batch scripts
-  for *this* run are included, under `tcrdock/atlas_peptide_background_*/`.
+  (4.8 GB). The per-complex summary statistics derived from them are here, in
+  `tcrdock/dt_out/atlas_peptide_background/collated_results_w_pae.tsv`
+  (34,738 × 61, including `pmhc_tcr_pae`).
+- **Generated per-job SLURM scripts** from earlier folding runs — 24,993 files,
+  machine-written one per complex by `create_tcrdock_batch_slurms.py`, which is
+  here. The batch scripts for *this* run are included, under
+  `tcrdock/atlas_peptide_background_*/`.
 - **The Singularity container** (`.sif`, 13.8 GB). Its build recipe and the
   AlphaFold patches it applies are included, under
   `BEAM_comparison/gh_submission/container/`.
-- **Individual tables over 20 MB**, and the `_pre_ttd_removal_backup/` tree.
+- The `_pre_ttd_removal_backup/` tree (superseded duplicates).
 
-Everything excluded is either regenerable from the code here or available on
-request. GitHub Pages caps a published site at 1 GB and this repository also
-serves www.yizhouyu.com, which is what sets the ceiling.
+## A note on GitHub Pages
+
+This repository also serves www.yizhouyu.com. A published Pages site may be no
+larger than 1 GB, and this folder is ~1 GB on its own, so the repository root
+carries a `_config.yml` that excludes `tcr-pmhc-specificity` from the site build.
+The folder is fully present in the repository — browsable on github.com, and
+included in any clone — it is simply not copied into the published website. The
+site itself stays at ~128 MB.
 
 ## Also here
 
-- `models/` — the trained classifier weights, xz-compressed (see `models/README.md`).
-- `session_scripts/` — ad-hoc scripts used to derive numbers quoted in the analysis
-  (COVID enrichment, netMHCpan parsing, training-overlap checks, collation). Working
-  scratch code kept for provenance, not a maintained library; several are superseded
-  iterations of each other.
+- `models/` — trained classifier weights, xz-compressed (see `models/README.md`).
+- `session_scripts/` — ad-hoc scripts used to derive numbers quoted in the
+  analysis (COVID enrichment, netMHCpan parsing, training-overlap checks,
+  collation). Working scratch code kept for provenance, not a maintained library.

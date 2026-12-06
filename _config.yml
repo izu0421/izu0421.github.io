@@ -1,0 +1,9 @@
+# This repository serves www.yizhouyu.com via GitHub Pages.
+#
+# tcr-pmhc-specificity/ is research code and data that accompanies a manuscript.
+# It lives in the repository (browsable and clonable on github.com) but is NOT
+# published to the website: GitHub Pages caps a published site at 1 GB, and the
+# folder is ~1 GB on its own. Excluding it keeps the site at its original ~108 MB
+# while letting the repository hold the full dataset.
+exclude:
+  - tcr-pmhc-specificity
